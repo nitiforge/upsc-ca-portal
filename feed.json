@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:53:05.927223+05:30",
+ "updated": "2026-11-29T07:58:17.889621+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,114 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+   "h": "Iran urges Iraq to reject U.S. interference in cross-border trade",
+   "link": "https://www.thehindu.com/news/international/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade/article71756783.ece",
+   "src": "The Hindu - International",
+   "t": "2026-11-29T07:43:13+05:30",
+   "date": "2026-11-29",
+   "snip": "The U.S. Treasury has asked Iraq to close ‌all border crossings with Iran ​except for two as part of Washington's policy ⁠of increasing economic pressure ⁠on Tehran, Iraqi Foreign Minister Fuad ‌Hussein said earlier this month",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
+   "h": "A dry spell for the folk",
+   "link": "https://www.thehindu.com/news/national/maharashtra/a-dry-spell-for-the-folk/article71754307.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T07:03:24+05:30",
+   "date": "2026-11-29",
+   "snip": "Drought, inflation and dwindling audiences have pushed Maharashtra’s tent Tamasha troupes into a financial crisis. Chinmay R. Gaikwad reports on how thousands of artistes and workers are struggling to sustain their livelihoods and keep the State’s traditional folk theatre alive, as they seek government support",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/uttar-pradesh/how-are-people-branded-mafias-allahabad-hc-asks-uttar-pradesh-government/article71756749.ece",
+   "h": "How are people branded Mafias, Allahabad HC asks Uttar Pradesh government",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/how-are-people-branded-mafias-allahabad-hc-asks-uttar-pradesh-government/article71756749.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T06:39:44+05:30",
+   "date": "2026-11-29",
+   "snip": "The order came on November 26 from a Division Bench of Justice Abdul Moin and Justice Pramod Kumar Srivastava of Lucknow Bench of the High Court which was hearing a writ petition filed by Gabbar Singh alias Devendra Pratap Singh alias Rajesh Singh",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+   "h": "Iran used Starlink in attacks on U.S. forces: report",
+   "link": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+   "src": "The Hindu - International",
+   "t": "2026-11-29T05:55:25+05:30",
+   "date": "2026-11-29",
+   "snip": "Starlink is not licensed to operate in Iran but Elon Musk has previously said the service is active there.",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+   "h": "Surging prices, stagnant wages hit household budget",
+   "link": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T05:20:26+05:30",
+   "date": "2026-11-29",
+   "snip": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social unrest: an exclusive series from The Hindu analysing the price-rise scenario",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/hackers-got-into-us-air-force-cloud-computing-system-but-critical-parts-not-impacted-report/article71755763.ece",
+   "h": "Hackers got into U.S. Air Force cloud computing system, but critical parts not impacted: report",
+   "link": "https://www.thehindu.com/news/international/hackers-got-into-us-air-force-cloud-computing-system-but-critical-parts-not-impacted-report/article71755763.ece",
+   "src": "The Hindu - International",
+   "t": "2026-11-29T04:43:05+05:30",
+   "date": "2026-11-29",
+   "snip": "A recent series of hackings and outages raised new concerns about the fragility of the country's digital networks and the prospect of continued disruptions",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/delcy-rodriguez-jorge-rodriguez-and-diosdado-cabello-venezuelas-capitulation-to-the-us/article71755556.ece",
+   "h": "Delcy Rodriguez, Jorge Rodriguez and Diosdado Cabello | Venezuela’s capitulation to the U.S.",
+   "link": "https://www.thehindu.com/news/international/delcy-rodriguez-jorge-rodriguez-and-diosdado-cabello-venezuelas-capitulation-to-the-us/article71755556.ece",
+   "src": "The Hindu - International",
+   "t": "2026-11-29T04:21:59+05:30",
+   "date": "2026-11-29",
+   "snip": "Since Nicolas Maduro’s abduction in January 2026, the Trump administration has taken de facto control of Venezuela’s oil trade and reshaped Caracas’s foreign policy, with little resistance from the country’s acting President and her allies",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
+   "h": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T04:20:57+05:30",
+   "date": "2026-11-29",
+   "snip": "MP Chowdry Mohammad Ramzan said the intention to increase the current strength of 540 seats has sparked apprehensions that “around 600 seats will go to North India and 200 to other regions”",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/rajasthan/rajasthan-panchayat-elections-congress-wins-257-up-pradhan-seats/article71755093.ece",
+   "h": "Rajasthan panchayat elections: Congress wins 257 up-pradhan seats",
+   "link": "https://www.thehindu.com/news/national/rajasthan/rajasthan-panchayat-elections-congress-wins-257-up-pradhan-seats/article71755093.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T03:11:07+05:30",
+   "date": "2026-11-29",
+   "snip": "The BJP registered a strong presence in Udaipur, Pali and Deeg districts, while the Congress showed an impressive performance in Jaisalmer, Rajsamand and Sawai Madhopur districts",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343171",
    "h": "आईआईटीएफ 2026 में केंद्रीय स्वास्थ्य मंत्रालय के स्वास्थ्य मंडप में लगभग 1.5 लाख लोगों की उपस्थिति दर्ज; ‘युवा भारत, स्वस्थ भारत’ के माध्यम से निवारक स्वास्थ्य सेवा और स्वस्थ जीवनशैली को बढ़ावा",
@@ -244,6 +352,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/news/national/kerala/when-transgender-welfare-initiatives-run-into-social-barriers/article71754425.ece",
+   "h": "When transgender welfare initiatives run into social barriers",
+   "link": "https://www.thehindu.com/news/national/kerala/when-transgender-welfare-initiatives-run-into-social-barriers/article71754425.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T02:03:34+05:30",
+   "date": "2026-11-29",
+   "snip": "The Kozhikode Corporation’s inability to find a building for a shelter home for transgender persons, reportedly because of the unwillingness of private owners to rent out their premises, highlights the challenges in translating official welfare initiatives for the community into reality",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/west-bengal/bengal-lop-post-must-go-to-trinamool-faction-with-majority-mla-support-cm-adhikari/article71755150.ece",
    "h": "Bengal LoP post must go to Trinamool faction with majority MLA support: CM Adhikari",
    "link": "https://www.thehindu.com/news/national/west-bengal/bengal-lop-post-must-go-to-trinamool-faction-with-majority-mla-support-cm-adhikari/article71755150.ece",
@@ -253,6 +373,18 @@
    "snip": "After the Calcutta High Court order, Ritabrata Banerjee ceases to be the Leader of Opposition and Akhruzzaman as the Opposition Chief Whip.",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/poorly-lit-roads-trigger-visibility-and-safety-issues-in-kochi/article71755241.ece",
+   "h": "Poorly lit roads trigger visibility and safety issues in Kochi",
+   "link": "https://www.thehindu.com/news/national/kerala/poorly-lit-roads-trigger-visibility-and-safety-issues-in-kochi/article71755241.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T01:56:37+05:30",
+   "date": "2026-11-29",
+   "snip": "Survey on to identify lacunae such as inadequate posts and faulty cables; acute visibility issues have led to accidents despite Cochin Smart Mission Limited replacing around 40,000 lights with energy-efficient LED lights of different lumen under a ₹38-crore project",
+   "cat": "Science & Tech",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -266,6 +398,30 @@
    "cat": "Economy",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/beyond-words-changathi-to-help-migrants-master-malayalam/article71754559.ece",
+   "h": "Beyond words: ‘Changathi’ to help migrants master Malayalam",
+   "link": "https://www.thehindu.com/news/national/kerala/beyond-words-changathi-to-help-migrants-master-malayalam/article71754559.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T01:09:37+05:30",
+   "date": "2026-11-29",
+   "snip": "Nadapuram panchayat becomes first centre in Kozhikode to roll out the initiative, with 90 workers enrolled; four-month training programme aims to teach basic Malayalam reading and writing skills",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/ezhumanthuruthu-in-keralams-kottayam-to-get-a-tourism-facelift-waterway-circuit-planned/article71754470.ece",
+   "h": "Ezhumanthuruthu in Keralam’s Kottayam to get a tourism facelift, waterway circuit planned",
+   "link": "https://www.thehindu.com/news/national/kerala/ezhumanthuruthu-in-keralams-kottayam-to-get-a-tourism-facelift-waterway-circuit-planned/article71754470.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T00:53:43+05:30",
+   "date": "2026-11-29",
+   "snip": "A delegation of Tourism department officials, accompanied by public representatives, recently visited the island, the Kariyar river and adjoining areas to assess their tourism potential and prepare a detailed project report",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/national/tamil-nadu/chennais-second-airport-tn-govt-writes-to-cabinet-secretary-flagging-lack-of-response-to-its-letter/article71754380.ece",
@@ -288,6 +444,30 @@
    "date": "2026-11-29",
    "snip": "The report advocates “resilience by design”, urging countries to develop and test corridor-continuity plans with neighbouring nations before disruptions occur, rather than responding reactively to each crisis.",
    "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/wrd-begins-to-desilt-jafrabad-supply-channel-in-tirupattur-to-discharge-excess-rainwater-into-palar-river/article71754334.ece",
+   "h": "WRD begins to desilt Jafrabad Supply Channel in Tirupattur to discharge excess rainwater into Palar river",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/wrd-begins-to-desilt-jafrabad-supply-channel-in-tirupattur-to-discharge-excess-rainwater-into-palar-river/article71754334.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T00:29:01+05:30",
+   "date": "2026-11-29",
+   "snip": "Thick vegetation on the water channel has blocked free flow of rainwater to irrigation tanks downstream, during monsoon",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/water-released-from-shenbagathoppu-mirugandanathidams-in-tiruvannamalai-due-to-rain/article71754339.ece",
+   "h": "Water released from Shenbagathoppu, Mirugandanathi dams in Tiruvannamalai due to rain",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/water-released-from-shenbagathoppu-mirugandanathidams-in-tiruvannamalai-due-to-rain/article71754339.ece",
+   "src": "The Hindu - National",
+   "t": "2026-11-29T00:27:38+05:30",
+   "date": "2026-11-29",
+   "snip": "Tiruvannamalai Collector Vandhana Garg has issued a warning for residents in Cheyyar, Arani, Vandavasi, and Polur towns along Kamadalam Naganathi river not to cross the waterbody as the waterflow in the river is on the rise",
+   "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
   },
@@ -434,6 +614,18 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/business/Industry/sun-siyam-eyes-india-rebound-plans-expansion-beyond-maldives/article71754583.ece",
+   "h": "Sun Siyam eyes India rebound, plans expansion beyond Maldives",
+   "link": "https://www.thehindu.com/business/Industry/sun-siyam-eyes-india-rebound-plans-expansion-beyond-maldives/article71754583.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-11-28T19:46:33+05:30",
+   "date": "2026-11-28",
+   "snip": "The Indian market is recovering, and November has been quite busy, with almost 100% occupancy in most of its properties, underlining India’s importance across the group’s six properties.",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343011",
@@ -4612,208 +4804,16 @@
    "score": 4
   },
   {
-   "id": "https://www.thehindu.com/news/international/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact/article71740941.ece",
-   "h": "WHO chief calls on U.S. to lift oil blockade on Cuba, citing health impact",
-   "link": "https://www.thehindu.com/news/international/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba-citing-health-impact/article71740941.ece",
-   "src": "The Hindu - International",
-   "t": "2026-11-25T07:59:31+05:30",
+   "id": "https://www.thehindu.com/opinion/editorial/beyond-generosity-on-india-nepal-ties/article71738937.ece",
+   "h": "Beyond generosity: on India-Nepal ties",
+   "link": "https://www.thehindu.com/opinion/editorial/beyond-generosity-on-india-nepal-ties/article71738937.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-11-25T08:02:32+05:30",
    "date": "2026-11-25",
-   "snip": "United Nations has also repeatedly warned of a growing humanitarian crisis on the island, calling the U.S. fuel blockade a violation of international ‌law and the human rights of all ​Cubans",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-global/civilisational-state-sco-dialogue-forum-history-culture-foreign-policy-10976798/",
-   "h": "The civilisational state: How the SCO forum reflects a shift in global politics",
-   "link": "https://indianexpress.com/article/explained/explained-global/civilisational-state-sco-dialogue-forum-history-culture-foreign-policy-10976798/",
-   "src": "Indian Express - Explained",
-   "t": "2026-11-25T07:44:59+05:30",
-   "date": "2026-11-25",
-   "snip": "",
+   "snip": "India must listen to Nepal’s grievances while lending a helping hand",
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/cm-to-open-vision-koyilandy-conclave-2026-on-nov-27/article71738633.ece",
-   "h": "CM to open ‘Vision Koyilandy Conclave 2026’ on Nov. 27",
-   "link": "https://www.thehindu.com/news/national/kerala/cm-to-open-vision-koyilandy-conclave-2026-on-nov-27/article71738633.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-25T07:26:50+05:30",
-   "date": "2026-11-25",
-   "snip": "The aim of the event is to conceive projects in sectors such as education, health, transport, agriculture, industry, tourism, and infrastructure development",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-sci-tech/whatsapp-web-security-risks-mha-advisory-safety-guidelines-10976949/",
-   "h": "Why government has advised against using WhatsApp Web for sensitive work",
-   "link": "https://indianexpress.com/article/explained/explained-sci-tech/whatsapp-web-security-risks-mha-advisory-safety-guidelines-10976949/",
-   "src": "Indian Express - Explained",
-   "t": "2026-11-25T07:01:04+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-law/contempt-of-court-india-bnss-section-384-explained-10976971/",
-   "h": "Contempt of court: Why defying a judge’s order is not always contempt",
-   "link": "https://indianexpress.com/article/explained/explained-law/contempt-of-court-india-bnss-section-384-explained-10976971/",
-   "src": "Indian Express - Explained",
-   "t": "2026-11-25T06:30:25+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/opinion/editorials/grammy-2027-women-nominations-music-industry-10977082/",
-   "h": "A Grammy list that narrows the gap",
-   "link": "https://indianexpress.com/article/opinion/editorials/grammy-2027-women-nominations-music-industry-10977082/",
-   "src": "Indian Express - Editorials",
-   "t": "2026-11-25T06:15:24+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/opinion/editorials/delhi-pollution-mcd-road-sweeping-machines-shortage-10977068/",
-   "h": "Missing machinery in Delhi’s fight for clean air",
-   "link": "https://indianexpress.com/article/opinion/editorials/delhi-pollution-mcd-road-sweeping-machines-shortage-10977068/",
-   "src": "Indian Express - Editorials",
-   "t": "2026-11-25T06:10:28+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/opinion/editorials/sad-bjp-alliance-punjab-assembly-elections-10977079/",
-   "h": "SAD-BJP must go beyond reunion of convenience",
-   "link": "https://indianexpress.com/article/opinion/editorials/sad-bjp-alliance-punjab-assembly-elections-10977079/",
-   "src": "Indian Express - Editorials",
-   "t": "2026-11-25T06:00:15+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/india/tamil-nadu-supreme-court-contempt-risk-lamp-lit-pillar-madurai-hill-10977227/",
-   "h": "Tamil Nadu runs Supreme Court contempt risk: Lamp lit, but not at pillar on Madurai hill",
-   "link": "https://indianexpress.com/article/india/tamil-nadu-supreme-court-contempt-risk-lamp-lit-pillar-madurai-hill-10977227/",
-   "src": "Indian Express - India",
-   "t": "2026-11-25T05:35:53+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/india/family-of-ailing-navy-veteran-jailed-in-qatar-seeks-indian-missions-help-for-his-release-10977118/",
-   "h": "Family of ailing Navy veteran jailed in Qatar seeks Indian mission’s help for his release",
-   "link": "https://indianexpress.com/article/india/family-of-ailing-navy-veteran-jailed-in-qatar-seeks-indian-missions-help-for-his-release-10977118/",
-   "src": "Indian Express - India",
-   "t": "2026-11-25T05:03:29+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/technology/chinese-tech-giant-huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-finds/article71740060.ece",
-   "h": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, U.S. jury finds",
-   "link": "https://www.thehindu.com/sci-tech/technology/chinese-tech-giant-huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-finds/article71740060.ece",
-   "src": "The Hindu - International",
-   "t": "2026-11-25T04:25:50+05:30",
-   "date": "2026-11-25",
-   "snip": "Huawei was also accused of doing business in countries subject to U.S. sanctions, including Iran and North Korea, and making false statements to U.S. government officials and banks as part of an effort to hide its misdeeds",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/maharashtra/juvenile-justice-board-hears-bail-plea-of-child-in-conflict-with-law-after-high-court-rejection/article71737833.ece",
-   "h": "Juvenile Justice Board Hears Bail Plea of Child in Conflict with Law After High Court Rejection",
-   "link": "https://www.thehindu.com/news/national/maharashtra/juvenile-justice-board-hears-bail-plea-of-child-in-conflict-with-law-after-high-court-rejection/article71737833.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-25T03:36:27+05:30",
-   "date": "2026-11-25",
-   "snip": "The High Court held that the CCL performed maneuvers with vehicles, posted videos on a page on Instagram, and operated vehicles without prioritizing safety, and that the parents knew of these acts but did not intervene",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/keralam-govt-forms-search-committee-to-find-experts-for-fresh-vizhinjam-erosion-study/article71738692.ece",
-   "h": "Keralam govt. forms search committee to find experts for fresh Vizhinjam erosion study",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-forms-search-committee-to-find-experts-for-fresh-vizhinjam-erosion-study/article71738692.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-25T03:24:44+05:30",
-   "date": "2026-11-25",
-   "snip": "Move follows the Kerala High Court’s decision to invalidate the report of the previous expert committee over conflict-of-interest concerns",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/human-metabolic-chamber-inaugurated-at-cmc-in-vellore/article71738645.ece",
-   "h": "Human Metabolic Chamber inaugurated at CMC in Vellore",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/human-metabolic-chamber-inaugurated-at-cmc-in-vellore/article71738645.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-25T03:21:25+05:30",
-   "date": "2026-11-25",
-   "snip": "The Human Metabolic Chamber is a room-sized calorimeter that measures oxygen consumption and carbon dioxide production while a volunteer lives, eats, and sleeps inside for 24 hours or longer",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/us-cia-odni-suffer-cybersecurity-breach-of-some-unclassified-information-nyt-reports/article71740185.ece",
-   "h": "U.S. CIA, ODNI suffer cybersecurity breach of some unclassified information, NYT reports",
-   "link": "https://www.thehindu.com/news/international/us-cia-odni-suffer-cybersecurity-breach-of-some-unclassified-information-nyt-reports/article71740185.ece",
-   "src": "The Hindu - International",
-   "t": "2026-11-25T03:13:34+05:30",
-   "date": "2026-11-25",
-   "snip": "While it was not clear specifically what unclassified material ​was compromised, information ‌at other government agencies was also believed to have been exposed in the breach",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/mumbai/mumbai-police-announce-traffic-curbs-for-vbas-samvidhan-samman-mahasabha-at-shivaji-park/article71739824.ece",
-   "h": "Mumbai Police announce traffic curbs for VBA’s Samvidhan Samman Mahasabha at Shivaji Park",
-   "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-police-announce-traffic-curbs-for-vbas-samvidhan-samman-mahasabha-at-shivaji-park/article71739824.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-25T01:46:15+05:30",
-   "date": "2026-11-25",
-   "snip": "The annual public rally, held ahead of Constitution Day on November 26, is being organised under the leadership of VBA national president Prakash Ambedkar",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/contract-awarded-to-iti-ltd-for-printing-licences-rcs-followed-due-tender-procedures-kerala-high-court-told/article71739696.ece",
-   "h": "Contract awarded to ITI Ltd. for printing licences, RCs followed due tender procedures, Kerala High Court told",
-   "link": "https://www.thehindu.com/news/national/kerala/contract-awarded-to-iti-ltd-for-printing-licences-rcs-followed-due-tender-procedures-kerala-high-court-told/article71739696.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-25T01:31:01+05:30",
-   "date": "2026-11-25",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
   }
  ]
 }
