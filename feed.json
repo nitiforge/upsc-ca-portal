@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:52:22.954151+05:30",
+ "updated": "2026-12-06T04:15:44.033519+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,138 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
+   "h": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T03:09:52+05:30",
+   "date": "2026-12-06",
+   "snip": "“For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+   "h": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+   "link": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-06T01:41:23+05:30",
+   "date": "2026-12-06",
+   "snip": "Hasan's lawyers spent his final hours on a series of appeals, including one that the U.S. Supreme Court denied about 10 minutes before the execution was scheduled to happen",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+   "h": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T00:49:18+05:30",
+   "date": "2026-12-06",
+   "snip": "K.S. Kandasamy and K. Vijayakarthikeyan urge the court to restrain DVAC from filing a charge sheet against them without furnishing the copies of the documents sought by them",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
+   "h": "Chennai Mayor launches projects for children",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T00:35:15+05:30",
+   "date": "2026-12-06",
+   "snip": "",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seats-if-delimitation-is-done-with-2011-census-data/article71780665.ece",
+   "h": "Tamil Nadu may have 70 Scheduled Caste, four ST Assembly seats if delimitation is done with 2011 Census data",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seats-if-delimitation-is-done-with-2011-census-data/article71780665.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T00:27:23+05:30",
+   "date": "2026-12-06",
+   "snip": "While the Bill does not specify a particular census for the exercise, it provides for the use of the ‘latest published Census figures available’ when it comes into force; since the SC population is more in the northern and central zones, more constituencies may be reserved for them in these areas",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
+   "h": "People’s Party and Vox | Return of the far-right in Spain",
+   "link": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-05T23:26:36+05:30",
+   "date": "2026-12-05",
+   "snip": "The right-wing alliance of PP and Vox together has 186 seats, which gives them an absolute majority in the 350-seat Congress of Deputies; Sanchez’s exit comes despite hiking the minimum wage, implementing a rational immigration policy, and delivering one of the fastest rates of economic growth in Europe",
+   "cat": "Society",
+   "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/two-krishi-bhavans-in-each-block-to-be-upgraded-into-smart-krishi-bhavans-says-agriculture-minister-t-siddique/article71781147.ece",
+   "h": "Two Krishi Bhavans in each block to be upgraded into Smart Krishi Bhavans, says Agriculture Minister T. Siddique",
+   "link": "https://www.thehindu.com/news/national/kerala/two-krishi-bhavans-in-each-block-to-be-upgraded-into-smart-krishi-bhavans-says-agriculture-minister-t-siddique/article71781147.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-05T23:20:49+05:30",
+   "date": "2026-12-05",
+   "snip": "Each Smart Krishi Bhavan will be equipped with a soil testing laboratory and plant health clinics to identify crop diseases and pest infestations, says Agriculture Minister T. Siddique",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/restoration-of-jk-statehood-under-consideration-says-union-minister/article71781398.ece",
+   "h": "Restoration of J&K Statehood under consideration, says Union Minister",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/restoration-of-jk-statehood-under-consideration-says-union-minister/article71781398.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-05T22:54:32+05:30",
+   "date": "2026-12-05",
+   "snip": "Minister of State for Social Justice and Empowerment, speaking to the media in Jammu, recalls assurance given in Parliament by Amit Shah, accuses Opposition bloc of misleading people over the proposed delimitation exercise",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-consider-plea-to-keep-children-safe-in-schools/article71781770.ece",
+   "h": "Supreme Court asks Centre to consider plea to keep children safe in schools",
+   "link": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-consider-plea-to-keep-children-safe-in-schools/article71781770.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-05T22:48:21+05:30",
+   "date": "2026-12-05",
+   "snip": "The petition requests written policies on child-on-child abuse, staff allegations, and cyberbullying, spurred by two violent assaults on girls in classrooms within three days in late October",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/karnataka/manotsava-opens-with-discussions-on-diverse-mental-health-themes/article71781726.ece",
+   "h": "Manotsava opens with discussions on diverse mental health themes",
+   "link": "https://www.thehindu.com/news/national/karnataka/manotsava-opens-with-discussions-on-diverse-mental-health-themes/article71781726.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-05T22:39:43+05:30",
+   "date": "2026-12-05",
+   "snip": "The national mental health festival provides a platform to bring India’s growing mental health research into wider public conversations",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
+   "h": "Don’t consider FCRA Amendment Bill during Winter Session, allow JPC to finish its work: Venugopal",
+   "link": "https://www.thehindu.com/news/national/dont-consider-fcra-amendment-bill-during-winter-session-allow-jpc-to-finish-its-work-venugopal/article71781346.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-05T22:17:08+05:30",
+   "date": "2026-12-05",
+   "snip": "The Congress leader points out that the Joint Parliamentary Committee was constituted only in September, and says the panel should not be allowed to submit its report unless all stakeholders are taken into confidence",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345976",
    "h": "भारतीय रेलवे ने नवंबर 2026 में 140.63 मीट्रिक टन माल ढुलाई का रिकॉर्ड बनाया, जो नवंबर 2025 के मुकाबले 3.63 प्रतिशत अधिक है",
@@ -256,6 +388,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+   "h": "China tunnel fire kills 26, world’s deadliest in years",
+   "link": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-05T21:45:48+05:30",
+   "date": "2026-12-05",
+   "snip": "An initial report said 26 people were found trapped on site, with 22 showing “no signs of life”, while another four people were taken to hospital for treatment",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
    "h": "Tiger escapes from rescue centre on Chennai suburbs; massive search launched",
    "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece",
@@ -482,6 +626,18 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+   "h": "Sniffing ozone, sensing guncotton, the Schonbein way",
+   "link": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-05T12:33:32+05:30",
+   "date": "2026-12-05",
+   "snip": "On December 5, 1846, German-Swiss chemist Christian Freidrich Schonbein received a patent titled “Improvement in preparation of cotton-wool and other substances as substitutes for gunpowder” for his discovery of guncotton. In a lifetime of chemistry, Schonbein made a number of important findings. A.S.Ganesh tells you how he managed it all, the Schonbein way…",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345942",
@@ -4657,162 +4813,6 @@
    "snip": "Justice N. Anand Venkatesh decides to order special counselling to resolve the matrimonial disputes that had arisen during the COVID-19 period",
    "cat": "Polity",
    "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/dmk-to-maintain-equidistance-from-bjp-and-congress/article71762697.ece",
-   "h": "DMK to maintain equidistance from BJP and Congress",
-   "link": "https://www.thehindu.com/news/national/dmk-to-maintain-equidistance-from-bjp-and-congress/article71762697.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:49:53+05:30",
-   "date": "2026-12-01",
-   "snip": "DMK president Stalin firmly rules out any tie-up with the BJP following speculation over his party’s decision to support the delimitation Bill",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece",
-   "h": "Justice on the line: on cyberstalking, technology-driven crimes of revenge",
-   "link": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:48:27+05:30",
-   "date": "2026-12-01",
-   "snip": "Technology-driven crimes against women are now frequent",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/nanna-guruthu-campaign-opens-doors-to-welfare-benefits-for-84-freed-bonded-labourers/article71761554.ece",
-   "h": "‘Nanna Guruthu’ campaign opens doors to welfare benefits for 84 freed bonded labourers",
-   "link": "https://www.thehindu.com/news/national/karnataka/nanna-guruthu-campaign-opens-doors-to-welfare-benefits-for-84-freed-bonded-labourers/article71761554.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:48:19+05:30",
-   "date": "2026-12-01",
-   "snip": "Rehabilitation should go beyond providing government benefits and focus on the overall development and economic self-reliance of affected families, says Mandya Zilla Panchayat CEO K.R. Nandini",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/rural-education-sanitation-gaps-in-karnataka-need-urgent-csr-attentiongovernor-sudha-yadav/article71762320.ece",
-   "h": "Rural education, sanitation gaps in Karnataka need urgent CSR attention: Governor Sudha Yadav",
-   "link": "https://www.thehindu.com/news/national/karnataka/rural-education-sanitation-gaps-in-karnataka-need-urgent-csr-attentiongovernor-sudha-yadav/article71762320.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:46:49+05:30",
-   "date": "2026-12-01",
-   "snip": "A developed India cannot be built on islands of excellence surrounded by gaps in opportunity. Bengaluru’s prosperity must translate into opportunities for the rest of Karnataka, says Infosys co-founder and former CEO Shibulal",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
-   "h": "Rightward shift: on Spain’s election results",
-   "link": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-01T00:46:49+05:30",
-   "date": "2026-12-01",
-   "snip": "Spain has voted out a government that had great moral clarity",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/maharashtra/party-functionaries-strongly-oppose-delimitation-bill-says-ncpsp-mp-amar-kale/article71761961.ece",
-   "h": "Party functionaries strongly oppose Delimitation Bill, says NCP(SP) MP Amar Kale",
-   "link": "https://www.thehindu.com/news/national/maharashtra/party-functionaries-strongly-oppose-delimitation-bill-says-ncpsp-mp-amar-kale/article71761961.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:12:29+05:30",
-   "date": "2026-12-01",
-   "snip": "Rohit Pawar, the NCP (SP) MLA from Karjat-Jamkhed, has also voiced opposition to the Bill",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/andhra-pradesh/jagan-mohan-reddy-welcomes-50-uniform-increase-in-lok-sabha-seats-seeks-safeguards-in-delimitation/article71760672.ece",
-   "h": "Jagan Mohan Reddy welcomes 50% uniform increase in Lok Sabha seats, seeks safeguards in delimitation",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/jagan-mohan-reddy-welcomes-50-uniform-increase-in-lok-sabha-seats-seeks-safeguards-in-delimitation/article71760672.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:11:53+05:30",
-   "date": "2026-12-01",
-   "snip": "YSRCP chief Mr. Reddy said a uniform increase was significant for southern States, which could otherwise face a greater adverse impact if delimitation were based solely on population figures from the post-2026 Census",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/bengaluru-tech-summit-gets-iso-certification/article71762406.ece",
-   "h": "Bengaluru Tech Summit gets ISO certification",
-   "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-tech-summit-gets-iso-certification/article71762406.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:10:35+05:30",
-   "date": "2026-12-01",
-   "snip": "",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/scst-representation-will-not-decrease-after-delimitation-and-seat-increase-shah-tells-lok-sabha/article71761937.ece",
-   "h": "SC/ST representation will not decrease after delimitation and seat increase, Shah tells Lok Sabha",
-   "link": "https://www.thehindu.com/news/national/scst-representation-will-not-decrease-after-delimitation-and-seat-increase-shah-tells-lok-sabha/article71761937.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:09:59+05:30",
-   "date": "2026-12-01",
-   "snip": "Amit Shah argues that they will get an even better share once seats are fixed on the basis of 2011 Census; says government introduced 50% increase in seats for all States on the suggestion of Opposition parties",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/delimitation-bill-opposition-reaches-out-to-individual-mps-after-setback/article71762202.ece",
-   "h": "Delimitation Bill: Opposition reaches out to individual MPs after setback",
-   "link": "https://www.thehindu.com/news/national/delimitation-bill-opposition-reaches-out-to-individual-mps-after-setback/article71762202.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:09:23+05:30",
-   "date": "2026-12-01",
-   "snip": "The absence of RJD and JMM at the morning meeting raised speculation of further attrition in Opposition ranks though both the parties asserted that they remain opposed to the delimitation legislative package",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/uttar-pradesh/sps-akhilesh-sun-rahe-hain-initiative-pushes-citizen-centric-engagement/article71762152.ece",
-   "h": "SP’s ‘Akhilesh Sun Rahe Hain’ initiative pushes citizen-centric engagement",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/sps-akhilesh-sun-rahe-hain-initiative-pushes-citizen-centric-engagement/article71762152.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:08:55+05:30",
-   "date": "2026-12-01",
-   "snip": "Within eight days of its launch, the party has received 42,321 submissions from youth on their concerns; ‘Several citizen suggestions have already been incorporated into the party’s manifesto,’ the SP team behind the initiative says",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/government-tables-delimitation-bill-amid-protests-in-lok-sabha/article71762245.ece",
-   "h": "Government tables delimitation Bill amid protests in Lok Sabha",
-   "link": "https://www.thehindu.com/news/national/government-tables-delimitation-bill-amid-protests-in-lok-sabha/article71762245.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T00:03:19+05:30",
-   "date": "2026-12-01",
-   "snip": "Home Minister Amit Shah rejects concerns over dilution of reserved seats and J&K’s UT status; Opposition flags use of old Census data and risks of gerrymandering",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/mulling-further-action-on-mayor-care-initiative-of-thiruvananthapuram-corporation-minister/article71761892.ece",
-   "h": "Mulling further action on ‘Mayor Care’ initiative of Thiruvananthapuram Corporation : Minister",
-   "link": "https://www.thehindu.com/news/national/kerala/mulling-further-action-on-mayor-care-initiative-of-thiruvananthapuram-corporation-minister/article71761892.ece",
-   "src": "The Hindu - National",
-   "t": "2026-11-30T23:54:46+05:30",
-   "date": "2026-11-30",
-   "snip": "Allegations of collection of gifts and donations as part of Mayor Care. Shaji says district planning committee has not given approval for the scheme",
-   "cat": "Society",
-   "gs": "GS1",
    "score": 2
   }
  ]
