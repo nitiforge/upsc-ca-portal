@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:15:44.033519+05:30",
+ "updated": "2026-12-06T09:12:13.217575+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,30 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/photos/news-in-frames-a-bitter-season-for-walnut-growers/article71782995.ece",
+   "h": "News In Frames: A bitter season for walnut growers",
+   "link": "https://www.thehindu.com/photos/news-in-frames-a-bitter-season-for-walnut-growers/article71782995.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T07:25:44+05:30",
+   "date": "2026-12-06",
+   "snip": "For generations, Kashmir’s walnut industry has sustained families across the Valley, but this livelihood is now under strain due to climate change, competition from imports, and weak infrastructure; farmers have called for urgent government intervention to sustain the trade",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
+   "h": "The dirt track to Parliament: Grassroots women leaders of Maharashtra",
+   "link": "https://www.thehindu.com/news/national/maharashtra/the-dirt-track-to-parliament-grassroots-women-leaders-of-maharashtra/article71776696.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T03:45:11+05:30",
+   "date": "2026-12-06",
+   "snip": "Over 30 years ago, the Indian Constitution was amended to ensure women were represented in village governance. Maharashtra soon reserved 50% of seats at the panchayat level for women. Yet men, money, and muscle still block their paths to Parliament, with many men forcing themselves into proxy positions in the gram panchayats. Radheshyam Jadhav reports on the women who did not let that happen and who still hope Parliament will open its doors to grassroots leaders like themselves",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 4
+  },
   {
    "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
    "h": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
@@ -74,6 +98,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
+   "h": "Price rise disrupts family budgets in Andhra Pradesh",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T00:13:26+05:30",
+   "date": "2026-12-06",
+   "snip": "Vegetable and grocery costs now take an increasingly large bite out of household budgets; rising residential rents consume another huge chunk, leaving little money for education and healthcare needs",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://www.thehindu.com/news/international/peoples-party-and-vox-return-of-the-far-right-in-spain/article71781912.ece",
@@ -3388,6 +3424,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/sci-tech/science/science-snapshots-december-6-2026/article71768550.ece",
+   "h": "Science Snapshots: December 6, 2026",
+   "link": "https://www.thehindu.com/sci-tech/science/science-snapshots-december-6-2026/article71768550.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-02T15:14:44+05:30",
+   "date": "2026-12-02",
+   "snip": "Three recent important research developments, all readable in one minute",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/sci-tech/energy-and-environment/as-rising-seas-redraw-coasts-shoreline-species-are-squeezed-off-the-map/article71764038.ece",
    "h": "As rising seas redraw coasts, shoreline species are being squeezed off the map",
    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/as-rising-seas-redraw-coasts-shoreline-species-are-squeezed-off-the-map/article71764038.ece",
@@ -4765,54 +4813,6 @@
    "snip": "“We made no effort to trace the lineage of 39 Naga ancestors, and we don’t intend to do it in future. This is because we collectively own them as Nagas,” said a key member of the delegation that brought the remains back from Pitt Rivers Museum",
    "cat": "History & Culture",
    "gs": "GS1",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
-   "h": "Odisha Assembly adjourned sine die 24 days ahead of schedule after passage of Appropriation Bill",
-   "link": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T03:09:50+05:30",
-   "date": "2026-12-01",
-   "snip": "The Odisha Appropriation Bill (No. 2), 2026 authorises the State government to spend an additional ₹24,150 crore from its consolidated funds during the 2026-27 financial year",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece",
-   "h": "Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side",
-   "link": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T02:04:32+05:30",
-   "date": "2026-12-01",
-   "snip": "Rahul Gandhi said he shared a good equation with people like Kiren Rijiju, Shivraj Singh Chouhan and Nitin Gadkari in the BJP, but certain other people in that party were \"hateful\"",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
-   "h": "Kerala High Court revokes suspension of Cusat employees",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T01:13:16+05:30",
-   "date": "2026-12-01",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/10023-matrimonial-disputes-recorded-during-covid-19-pandemic-in-tamil-nadu-and-puducherry-says-madras-high-court/article71761240.ece",
-   "h": "10,023 matrimonial disputes recorded during COVID-19 pandemic in Tamil Nadu and Puducherry, says Madras High Court",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/10023-matrimonial-disputes-recorded-during-covid-19-pandemic-in-tamil-nadu-and-puducherry-says-madras-high-court/article71761240.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-01T01:03:13+05:30",
-   "date": "2026-12-01",
-   "snip": "Justice N. Anand Venkatesh decides to order special counselling to resolve the matrimonial disputes that had arisen during the COVID-19 period",
-   "cat": "Polity",
-   "gs": "GS2",
    "score": 2
   }
  ]
