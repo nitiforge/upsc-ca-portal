@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:26:48.013565+05:30",
+ "updated": "2026-12-07T07:49:59.744590+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,30 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/telangana/telangana-issues-advisory-against-nipah-after-reported-cases-in-jagtial-district/article71785635.ece",
+   "h": "Telangana issues advisory against Nipah after reported cases in Jagtial district",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-issues-advisory-against-nipah-after-reported-cases-in-jagtial-district/article71785635.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-07T07:18:22+05:30",
+   "date": "2026-12-07",
+   "snip": "The advisory by the Director of Public Health and Family Welfare linked consumption of infected palm toddy for the illness among the individuals",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/who-is-boss-zelenskyy-questions-trumps-resolve-on-putin/article71785630.ece",
+   "h": "‘Who is boss?’ Zelenskyy questions Trump's resolve on Putin",
+   "link": "https://www.thehindu.com/news/international/who-is-boss-zelenskyy-questions-trumps-resolve-on-putin/article71785630.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-07T06:58:46+05:30",
+   "date": "2026-12-07",
+   "snip": "The Kremlin had announced that Russian Foreign Minister Sergey Lavrov, not President Putin, would lead Moscow's delegation to the G20 leaders' summit, scheduled for December 14-15 in Miami",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346263",
    "h": "डॉ. अम्बेडकर प्रतिष्ठान ने प्रेरणा स्थल पर बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाया",
@@ -242,6 +266,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/Delhi/rising-prices-squeeze-family-budgets-in-delhi-impact-education-healthcare/article71783818.ece",
+   "h": "Rising prices squeeze family budgets in Delhi, impact education, healthcare",
+   "link": "https://www.thehindu.com/news/cities/Delhi/rising-prices-squeeze-family-budgets-in-delhi-impact-education-healthcare/article71783818.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-06T23:11:58+05:30",
+   "date": "2026-12-06",
+   "snip": "For homemakers responsible for managing household budgets, fluctuating prices mean constantly adjusting shopping lists and meal plans",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/national/activist-arrested-in-noida-protest-case-can-sit-for-law-exams-with-police-escorts-supreme-court/article71783828.ece",
@@ -626,6 +662,18 @@
    "cat": "Environment",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/scientists-modify-tobacco-plant-to-make-chemo-drug/article71783347.ece",
+   "h": "Scientists modify tobacco plant to make chemo drug",
+   "link": "https://www.thehindu.com/sci-tech/science/scientists-modify-tobacco-plant-to-make-chemo-drug/article71783347.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-06T13:28:30+05:30",
+   "date": "2026-12-06",
+   "snip": "Researchers first isolated paclitaxel from the bark of the Pacific yew tree, but the tree produces too little for harvesting the bark to make sense. At the same time, paclitaxel has a complex structure and synthesising it is hard as well",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/national/bihar/patna-high-court-directs-bseb-to-correct-students-marks-in-2017-intermediate-examination/article71783324.ece",
@@ -4761,54 +4809,6 @@
    "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344205",
    "src": "PIB",
    "t": "2026-12-01T17:43:39.998693+05:30",
-   "date": "2026-12-01",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344223",
-   "h": "गोवा के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344223",
-   "src": "PIB",
-   "t": "2026-12-01T17:43:39.998667+05:30",
-   "date": "2026-12-01",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344225",
-   "h": "मेघालय के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344225",
-   "src": "PIB",
-   "t": "2026-12-01T17:43:39.998647+05:30",
-   "date": "2026-12-01",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344310",
-   "h": "भारतीय दूरसंचार नियामक प्राधिकरण ने “एक्सेस (वायरलाइन एवं वायरलेस) तथा ब्रॉडबैंड (वायरलाइन एवं वायरलेस) सेवा की गुणवत्ता के मानक (संशोधन) विनियम, 2026” जारी किए",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344310",
-   "src": "PIB",
-   "t": "2026-12-01T17:43:39.998623+05:30",
-   "date": "2026-12-01",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344222",
-   "h": "प्रधानमंत्री ने काशी और तमिलनाडु के बीच गहरे सांस्कृतिक और सभ्यतागत संबंधों पर आधारित आलेख साझा किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344222",
-   "src": "PIB",
-   "t": "2026-12-01T17:43:39.998596+05:30",
    "date": "2026-12-01",
    "snip": "",
    "cat": "Polity",
