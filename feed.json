@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:01:38.715208+05:30",
+ "updated": "2026-12-18T04:35:43.064157+05:30",
  "status": {
   "PIB": "failed: ParseError",
   "The Hindu - National": "ok (60)",
@@ -16,6 +16,42 @@
  },
  "items": [
   {
+   "id": "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
+   "h": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+   "link": "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-18T03:17:07+05:30",
+   "date": "2026-12-18",
+   "snip": "Amazon has warned that it may shift delivery operations outside of the city and has been running an extraordinary public pressure campaign against the bill",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
+   "h": "Rahul Gandhi slams Madhya Pradesh government over women being made to sit-ups",
+   "link": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-18T01:30:34+05:30",
+   "date": "2026-12-18",
+   "snip": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+   "h": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+   "link": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-18T01:04:58+05:30",
+   "date": "2026-12-18",
+   "snip": "The Bill that Trump vetoed had passed the Senate without opposition this month and the House nearly unanimously.",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece",
    "h": "AIADMK members move Madras High Court questioning Palaniswami’s actions",
    "link": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece",
@@ -26,6 +62,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
+   "h": "Bombay High Court pulls up BMC for offering sweeper’s post to pharmacy graduate",
+   "link": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-18T00:30:25+05:30",
+   "date": "2026-12-18",
+   "snip": "The Court directs the civic body to appoint the woman to a post suited to her educational qualifications within two weeks",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-pensioners-seek-welfare-corporation-demand-restoration-of-ops/article71827395.ece",
@@ -4764,54 +4812,6 @@
    "date": "2026-12-12",
    "snip": "The campaign sought help of local volunteers to push for ‘stronger enforcement of wetland protection measures and interception of untreated sewage’",
    "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-stays-suspension-of-engineer-who-warned-about-possible-collapse-of-government-school-building-roofs/article71808635.ece",
-   "h": "Karnataka High Court stays suspension of engineer who warned about possible collapse of government school building roofs",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-stays-suspension-of-engineer-who-warned-about-possible-collapse-of-government-school-building-roofs/article71808635.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-12T23:04:02+05:30",
-   "date": "2026-12-12",
-   "snip": "Directs the government to implement its promise of repairing all dilapidated school roofs across the State by the next monsoon",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/telangana/political-mobilisation-by-southern-states-could-have-stopped-delimitation-exercise-yogendra-yadav/article71808128.ece",
-   "h": "Political mobilisation by southern States could have stopped delimitation exercise: Yogendra Yadav",
-   "link": "https://www.thehindu.com/news/national/telangana/political-mobilisation-by-southern-states-could-have-stopped-delimitation-exercise-yogendra-yadav/article71808128.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-12T22:41:58+05:30",
-   "date": "2026-12-12",
-   "snip": "Yogendra Yadav criticised AIMIM chief Asaduddin Owaisi and Chandrashekhar Azad Ravan for their stance on Delimitation Bill",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/telangana/expedite-uppal-flyover-work-cm-revanth/article71808566.ece",
-   "h": "Expedite Uppal flyover work: Telangana CM Revanth",
-   "link": "https://www.thehindu.com/news/national/telangana/expedite-uppal-flyover-work-cm-revanth/article71808566.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-12T22:36:50+05:30",
-   "date": "2026-12-12",
-   "snip": "The Chief Minister also asked officials to examine the possibility of extending the deadline for the Layout Regularisation Scheme (LRS)",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/maharashtra/congress-mp-accuses-bjp-of-trying-to-lure-him-party-colleagues-into-supporting-delimitation-bill/article71808493.ece",
-   "h": "Congress MP accuses BJP of trying to lure him, party colleagues into supporting delimitation Bill",
-   "link": "https://www.thehindu.com/news/national/maharashtra/congress-mp-accuses-bjp-of-trying-to-lure-him-party-colleagues-into-supporting-delimitation-bill/article71808493.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-12T22:32:47+05:30",
-   "date": "2026-12-12",
-   "snip": "Congress MP from Maharashtra says he stood by the Congress leadership in opposing the legislation, expresses displeasure over NCP(SP)’s support to the Centre’s move",
-   "cat": "Polity",
    "gs": "GS2",
    "score": 2
   }
