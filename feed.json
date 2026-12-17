@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T01:47:47.715081+05:30",
+ "updated": "2026-12-17T07:01:50.547209+05:30",
  "status": {
-  "PIB": "ok (20)",
+  "PIB": "failed: ParseError",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
@@ -15,6 +15,78 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+   "h": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
+   "link": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T03:57:37+05:30",
+   "date": "2026-12-17",
+   "snip": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/hotels-need-separate-copyright-licence-to-play-music-on-cable-tv-in-rooms-sc-says/article71824668.ece",
+   "h": "Hotels need separate copyright licence to play music on cable TV in rooms, SC says",
+   "link": "https://www.thehindu.com/news/national/hotels-need-separate-copyright-licence-to-play-music-on-cable-tv-in-rooms-sc-says/article71824668.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T03:27:23+05:30",
+   "date": "2026-12-17",
+   "snip": "A Bench of Justices K.V. Viswanathan and Arun Palli upheld an order of the Calcutta High Court restraining a Siliguri hotel from making available to its guests, without a licence, the works of the Indian Performing Right Society",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/uttar-pradesh/noida-protest-cases-allahabad-high-court-questions-evidence-against-activists-flag-police-lapses/article71824662.ece",
+   "h": "Noida protest cases: Allahabad High Court questions evidence against activists, flag police lapses",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/noida-protest-cases-allahabad-high-court-questions-evidence-against-activists-flag-police-lapses/article71824662.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T03:06:47+05:30",
+   "date": "2026-12-17",
+   "snip": "The Uttar Pradesh Police have relied on witness statements, alleged WhatsApp and Telegram group activity, material recovered during searches and financial transactions to accuse activists Aditya Anand and Satyam Verma of conspiring to instigate violence during the workers’ protests in Noida in April",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/mumbai/tiger-shroff-firing-case-four-accused-seek-to-retract-confessions-judicial-custody-extended-till-december-28/article71822752.ece",
+   "h": "Tiger Shroff firing case: Four accused seek to retract confessions, judicial custody extended till December 28",
+   "link": "https://www.thehindu.com/news/cities/mumbai/tiger-shroff-firing-case-four-accused-seek-to-retract-confessions-judicial-custody-extended-till-december-28/article71822752.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T02:23:50+05:30",
+   "date": "2026-12-17",
+   "snip": "The court also allowed an application submitted by the Byculla jail superintendent regarding the submission of applications by the two women accused",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/haryana/ahead-of-chandigarh-municipal-election-manish-tewari-pledges-1-crore-per-underdeveloped-ward/article71822208.ece",
+   "h": "Ahead of Chandigarh municipal election, Manish Tewari pledges ₹1 crore per underdeveloped ward",
+   "link": "https://www.thehindu.com/news/national/haryana/ahead-of-chandigarh-municipal-election-manish-tewari-pledges-1-crore-per-underdeveloped-ward/article71822208.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T02:19:06+05:30",
+   "date": "2026-12-17",
+   "snip": "Congress MP presents a ‘comprehensive report card’ of his work as the MP representing Chandigarh over the past two-and-a-half years",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-seeks-cjps-ratna-singhs-response-in-contempt-case/article71822589.ece",
+   "h": "Delhi High Court seeks CJP’s Ratna Singh’s response in contempt case",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-seeks-cjps-ratna-singhs-response-in-contempt-case/article71822589.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T02:08:26+05:30",
+   "date": "2026-12-17",
+   "snip": "In a letter dated November 2, Amol Sinha said appropriate steps could be taken to initiate proceedings against Ratna Singh under Section 15(2) of the Contempt of Courts Act",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350540",
    "h": "भारत में अपशिष्ट के उच्चस्तरीय प्रसंस्करण को बढ़ावा देने के लिए एमओएचयूए ने अपशिष्ट से विद्युत उत्पादन पर राष्ट्रीय गोलमेज सम्मेलन आयोजित किया",
@@ -254,6 +326,42 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/karnataka/empower-girls-through-education-and-entrepreneurship-says-kbn-varsity-chancellornasheman-school-marks-50-years-of-educational-service/article71822952.ece",
+   "h": "Empower girls through education and entrepreneurship, says KBN varsity Chancellor; Nasheman School marks 50 years of educational service",
+   "link": "https://www.thehindu.com/news/national/karnataka/empower-girls-through-education-and-entrepreneurship-says-kbn-varsity-chancellornasheman-school-marks-50-years-of-educational-service/article71822952.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T01:42:34+05:30",
+   "date": "2026-12-17",
+   "snip": "Education must enable girls to become independent, pursue meaningful careers and venture into entrepreneurship, said Dr Hafiz Syed Mohammed Ali Al Hussaini",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+   "h": "NMC launches online portal to streamline recognition of foreign medical qualifications and enlistment of foreign medical institutions",
+   "link": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T01:31:04+05:30",
+   "date": "2026-12-17",
+   "snip": "‘This will provide students and parents with an accessible reference to verify the recognition status of institutions before taking admission,’ said a senior health ministry official",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/pandit-groups-invite-neeraj-atri-to-jammu-days-after-facing-fir-in-punjab-jksa-pdp-seek-police-action/article71823479.ece",
+   "h": "Pandit groups invite Neeraj Atri to Jammu days after facing FIR in Punjab; JKSA, PDP seek police action",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/pandit-groups-invite-neeraj-atri-to-jammu-days-after-facing-fir-in-punjab-jksa-pdp-seek-police-action/article71823479.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-17T01:05:49+05:30",
+   "date": "2026-12-17",
+   "snip": "The invite has come three days after the Punjab Police lodged a First Information Report (FIR) against Neeraj Atri",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://www.thehindu.com/news/national/tamil-nadu/vijays-shopping-mall-application-appears-to-have-been-expedited-after-he-became-chief-minister-madras-high-court/article71821920.ece",
@@ -4706,114 +4814,6 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348521",
-   "h": "जोधपुर कौशल महोत्सव 2026 को लेकर प्रेस कॉन्फ्रेंस आयोजित : देश की 60+ बड़ी कंपनियां देंगी युवाओं को 5,000 से अधिक रोजगार के अवसर",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348521",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492511+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348589",
-   "h": "भारतीय सेना ने ‘इनो-योद्धा 2026-27’ के दौरान सैनिकों द्वारा विकसित नवाचारों का प्रदर्शन किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348589",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492493+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348578",
-   "h": "राष्ट्रीय मानव अधिकार आयोग, भारत ने ओडिशा के सुबर्णपुर जिले के एक सरकारी विद्यालय के छात्रावास में दो छात्रों की संदिग्ध परिस्थितियों में हुई मौत के मामले का स्वतः संज्ञान लिया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348578",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492474+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348609",
-   "h": "डीआरआई ने पूर्वोत्तर के दो अभियानों में 22 किलोग्राम से अधिक नशीली दवाएं जब्त कीं; तीन लोग गिरफ्तार किये गये",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348609",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492455+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348608",
-   "h": "सीएक्यूएम ने गाजियाबाद और हापुड़ में विंटर एक्शन प्लान के क्रियान्वयन की समीक्षा की; प्रदूषण नियंत्रण के लिए ठोस प्रगति सुनिश्चित करने के निर्देश दिए",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348608",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492434+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348586",
-   "h": "केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने कहा, अब ड्रग कार्टेल के पास छिपने की कोई जगह नहीं बची है",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348586",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492412+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348630",
-   "h": "रक्षा सचिव राजेश कुमार सिंह ने अखिल भारतीय डीएडी प्रश्नोत्तरी प्रतियोगिता 2026 के फाइनल समारोह में भाग लिया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348630",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.492387+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348652",
-   "h": "प्रधानमंत्री श्री नरेन्द्र मोदी ने हैदराबाद में खेलो इंडिया यूथ गेम्स 2026 के शुभारंभ के अवसर पर युवा खिलाड़ियों से उत्साह और खेल भावना के साथ प्रतिस्पर्धा करने का आग्रह किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348652",
-   "src": "PIB",
-   "t": "2026-12-12T02:57:30.491436+05:30",
-   "date": "2026-12-12",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/past-history-of-vandalurs-elusive-tiger-necessary-to-decide-whether-it-should-be-killed-says-expert/article71804657.ece",
-   "h": "Past history of Vandalur’s elusive tiger necessary to decide whether it should be killed, says expert",
-   "link": "https://www.thehindu.com/news/national/past-history-of-vandalurs-elusive-tiger-necessary-to-decide-whether-it-should-be-killed-says-expert/article71804657.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-12T01:34:58+05:30",
-   "date": "2026-12-12",
-   "snip": "Wildlife scientist Y.V. Jhala asserts that if GFD-22 ’s previous human kills were accidental encounters, it will run away and go back into the jungle if left alone, but if they were deliberate, leaving it in the landscape risked further fatalities and a backlash against tigers",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
   }
  ]
 }
