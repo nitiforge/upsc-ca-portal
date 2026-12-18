@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:27:19.694605+05:30",
+ "updated": "2026-12-19T04:57:08.272129+05:30",
  "status": {
   "PIB": "failed: ParseError",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,78 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+   "h": "Clinical Establishments Bill passed in Maharashtra Assembly",
+   "link": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T04:15:18+05:30",
+   "date": "2026-12-19",
+   "snip": "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
+   "h": "NY judge sentences Mangione to 35 years in prison in health exec killing",
+   "link": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-19T03:37:44+05:30",
+   "date": "2026-12-19",
+   "snip": "Federal prosecutors had initially sought the death penalty against Mangione until the judge handling the case, Margaret Garnett, dismissed the charges that would have made him eligible for capital punishment",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece",
+   "h": "‘Bibles, babies, borders and bullets’: Hegseth’s campaign-style speech at AmericaFest",
+   "link": "https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-19T03:05:39+05:30",
+   "date": "2026-12-19",
+   "snip": "At the annual conference run by Turning Point USA, Pete Hegseth framed what he considered the political battlefield before them as both political parties gear up for the next presidential campaign",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/assam/cag-flags-systemic-lapses-unfruitful-spending-across-assam-government-departments/article71832809.ece",
+   "h": "CAG flags systemic lapses, unfruitful spending across Assam government departments",
+   "link": "https://www.thehindu.com/news/national/assam/cag-flags-systemic-lapses-unfruitful-spending-across-assam-government-departments/article71832809.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T02:21:14+05:30",
+   "date": "2026-12-19",
+   "snip": "The CAG's latest report on Social, Economic and General Sectors for the \"period ended March 2025\" was tabled in the assembly on December 18",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-issues-contempt-notices-to-four-officials-over-delays-in-veterinary-hospital-staffing/article71831349.ece",
+   "h": "Delhi High Court issues contempt notices to four officials over delays in veterinary hospital staffing",
+   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-issues-contempt-notices-to-four-officials-over-delays-in-veterinary-hospital-staffing/article71831349.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T01:43:57+05:30",
+   "date": "2026-12-19",
+   "snip": "The order was passed on December 7 in a public interest litigation concerning the functioning of government veterinary hospitals and dispensaries in Delhi",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/mumbai/sunburn-festival-2026-mumbai-traffic-police-issue-advisory-for-mahalaxmi-racecourse/article71831490.ece",
+   "h": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse",
+   "link": "https://www.thehindu.com/news/cities/mumbai/sunburn-festival-2026-mumbai-traffic-police-issue-advisory-for-mahalaxmi-racecourse/article71831490.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T01:25:11+05:30",
+   "date": "2026-12-19",
+   "snip": "Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urged to use public transport",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
   {
    "id": "https://www.thehindu.com/news/national/tamil-nadu/541-graduands-receive-degrees-during-73rd-graduation-day-of-am-jain-college/article71831670.ece",
    "h": "541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
@@ -40,6 +112,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece",
+   "h": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T01:02:39+05:30",
+   "date": "2026-12-19",
+   "snip": "A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
    "h": "Muttikompan cannot be released into the wild for now, says report before Kerala HC",
    "link": "https://www.thehindu.com/news/national/kerala/muttikomban-cannot-be-released-into-the-wild-for-now-says-report-before-kerala-hc/article71831915.ece",
@@ -47,6 +131,18 @@
    "t": "2026-12-19T00:58:46+05:30",
    "date": "2026-12-19",
    "snip": "The elephant had repeatedly strayed into human habitations in Wayanad and destroyed crops, triggering panic among residents of Valluvadi, Panayambam, and Vadakkanad",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece",
+   "h": "At Asansol’s Chinakuri mine, cheap coal, cheaper lives",
+   "link": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T00:51:19+05:30",
+   "date": "2026-12-19",
+   "snip": "On the evening of December 13, about 61 miners were buried in the tunnels of a coal mine, hundreds of metres underground, after an explosion in West Bengal’s Paschim Bardhaman district. After five days of rescue operations, 42 bodies have been found. Shrabana Chatterjee stays with the families of victims, mine workers, and rescue teams, to report on the blast and the questions it has raised on safety protocols and the value of human life",
    "cat": "Economy",
    "gs": "GS3",
    "score": 2
@@ -72,6 +168,42 @@
    "date": "2026-12-19",
    "snip": "A total of 34 deaths due to man-animal conflict have been reported this year, of which nearly 80% were owing to elephant attacks: Reddy",
    "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/bihar/rlm-chief-upendra-kushwaha-petitions-bihar-speaker-to-end-membership-of-3-rebel-mlas/article71831245.ece",
+   "h": "RLM chief Upendra Kushwaha petitions Bihar Speaker to end membership of 3 rebel MLAs",
+   "link": "https://www.thehindu.com/news/national/bihar/rlm-chief-upendra-kushwaha-petitions-bihar-speaker-to-end-membership-of-3-rebel-mlas/article71831245.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T00:38:13+05:30",
+   "date": "2026-12-19",
+   "snip": "RLM faction led by Mr. Kushwaha seeks action under the Tenth Schedule of the Constitution, citing anti-party activities and disregard for the party’s official decisions.",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/central-railway-to-run-40-winter-special-train-services-for-christmas-and-new-year/article71832512.ece",
+   "h": "Central Railway to run 40 winter special train services for Christmas and New Year",
+   "link": "https://www.thehindu.com/news/national/maharashtra/central-railway-to-run-40-winter-special-train-services-for-christmas-and-new-year/article71832512.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T00:34:59+05:30",
+   "date": "2026-12-19",
+   "snip": "Special trains will connect Mumbai and Pune with Nagpur, Goa, Karnataka, Kerala and Delhi; additional Christmas special announced between Panvel and Hyderabad",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/sonal-shah-launches-cisf-welfare-associations-website-distributes-financial-assistance-to-children-with-disabilities/article71832567.ece",
+   "h": "Sonal Shah launches CISF welfare association’s website, distributes financial assistance to children with disabilities",
+   "link": "https://www.thehindu.com/news/national/sonal-shah-launches-cisf-welfare-associations-website-distributes-financial-assistance-to-children-with-disabilities/article71832567.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T00:27:36+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
   },
@@ -4680,138 +4812,6 @@
    "date": "2026-12-14",
    "snip": "",
    "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349205",
-   "h": "सीएसआईआर-एनबीआरआई में गुलदाउदी और कोलियस प्रदर्शनी-सह-फ्लोरिटेक सम्‍मेलन 2026 में फूलों की खेती में वैज्ञानिक उपलब्धियों का प्रदर्शन; नीति आयोग की सदस्य डॉ. जोराम अनिया ने गुलदाउदी की दो नई किस्में जारी कीं",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349205",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662243+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349207",
-   "h": "ऊटी में राष्ट्रीय जनजातीय खाद्य महोत्सव के समापन के साथ जनजातीय खाद्य एवं पोषण सुरक्षा पर जोर दिया गया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349207",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662222+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349204",
-   "h": "राष्ट्रीय प्राणी उद्यान ने जैव विविधता संरक्षण एवं पर्यावरण जागरुकता को बढ़ावा देने के लिए 25वीं संडे बर्ड वॉक व पशु चिकित्सा आउटरीच कार्यक्रम का आयोजन किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349204",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662202+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349231",
-   "h": "पश्चिम बंगाल की चिनाकुरी नंबर 3 कोयला खदान में हुए विस्फोट के संबंध में अद्यतन जानकारी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349231",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662183+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349221",
-   "h": "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के अवसर पर ब्रिटेन के प्रधानमंत्री से मुलाकात की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349221",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662165+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349222",
-   "h": "प्रधानमंत्री ने जी-20 नेता शिखर सम्मेलन के दौरान जर्मनी के चांसलर से मुलाकात की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349222",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662143+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349214",
-   "h": "एकलव्य मॉडल आवासीय विद्यालय",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349214",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.661242+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece",
-   "h": "AI-driven cyberattacks could trigger global digital outages, experts warn",
-   "link": "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-14T12:17:46+05:30",
-   "date": "2026-12-14",
-   "snip": "A series of high-profile digital disruptions, spanning Microsoft services, banking networks and air travel systems, has highlighted the vulnerabilities that accompany an increasingly technology-driven world, point out experts in Keralam",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-sci-tech/whatsapp-sim-binding-govt-u-turn-logout-rules-2027-11004900/",
-   "h": "No SIM, no access : How the govt’s new SIM-binding rules will affect your WhatsApp",
-   "link": "https://indianexpress.com/article/explained/explained-sci-tech/whatsapp-sim-binding-govt-u-turn-logout-rules-2027-11004900/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-14T12:16:48+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/business/Industry/bombay-hc-upholds-14-billion-tax-demand-against-automaker-skoda-volkswagen/article71813032.ece",
-   "h": "Bombay HC upholds $1.4 billion tax demand against automaker Skoda Volkswagen",
-   "link": "https://www.thehindu.com/business/Industry/bombay-hc-upholds-14-billion-tax-demand-against-automaker-skoda-volkswagen/article71813032.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-14T12:15:48+05:30",
-   "date": "2026-12-14",
-   "snip": "The Customs authorities have accused the company of deliberately misleading them by importing parts as individual components in separate shipments, instead of as \"completely knocked down\" (CKD) units, which attract higher duties",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
-   "h": "G20 Summit in Miami: Who are the leaders attending, Putin participation, likely agenda, and key disputes",
-   "link": "https://www.thehindu.com/news/international/g20-summit-2026-miami-leaders-attending-putin-participation-likely-agenda-key-disputes/article71812921.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-14T12:07:06+05:30",
-   "date": "2026-12-14",
-   "snip": "G20 Miami summit: Attending leaders, agenda on AI, trade, Ukraine, Putin via Zoom, and security–venue controversies at Trump’s Doral resort",
-   "cat": "International Relations",
    "gs": "GS2",
    "score": 3
   }
