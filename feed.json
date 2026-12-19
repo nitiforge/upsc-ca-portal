@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:13:48.256088+05:30",
+ "updated": "2026-12-20T03:14:06.481002+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,42 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
+   "h": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+   "link": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-20T00:37:27+05:30",
+   "date": "2026-12-20",
+   "snip": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+   "h": "Cybercriminals siphon off ₹92 cr from Bank of Maharashtra; BCCI, State scheme accounts hit",
+   "link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-20T00:16:27+05:30",
+   "date": "2026-12-20",
+   "snip": "The fraudsters exploited vulnerabilities in the bank's portal to compromise its system",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/chennai/tmcm-seeks-supreme-court-bench-in-chennai/article71835712.ece",
+   "h": "TMC(M) seeks Supreme Court Bench in Chennai",
+   "link": "https://www.thehindu.com/news/cities/chennai/tmcm-seeks-supreme-court-bench-in-chennai/article71835712.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-20T00:15:11+05:30",
+   "date": "2026-12-20",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351980",
    "h": "ग्रामीण विकास में एआई के उपयोग पर राष्ट्रीय कार्यशाला 2.0",
@@ -122,6 +158,18 @@
    "cat": "Economy",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece",
+   "h": "Doral Declaration | No consensus",
+   "link": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-19T22:45:49+05:30",
+   "date": "2026-12-19",
+   "snip": "The Miami G20 summit’s final document calls for regulatory modernisation and innovation but omits references to climate change and major global conflicts",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/national/kerala/rti-online-portal-operational-across-keralam-state-govt-tells-high-court/article71835418.ece",
@@ -4764,54 +4812,6 @@
    "date": "2026-12-15",
    "snip": "India’s global climate justice demands sound hollow when its local communities face dispossession and displacement",
    "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/occupation-loop-on-israels-gadi-eisenkot-government/article71814228.ece",
-   "h": "Occupation loop: On Israel’s Gadi Eisenkot government",
-   "link": "https://www.thehindu.com/opinion/editorial/occupation-loop-on-israels-gadi-eisenkot-government/article71814228.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-15T13:00:48+05:30",
-   "date": "2026-12-15",
-   "snip": "Israel is changing, but it must also accept a two-state solution",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece",
-   "h": "Back on track: On India-Canada bilateral ties",
-   "link": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-15T12:58:44+05:30",
-   "date": "2026-12-15",
-   "snip": "India and Canada have been brought together by transactional pragmatism",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-   "h": "While IPCC scientists wait, nations spend years squabbling over a calendar",
-   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-15T12:08:22+05:30",
-   "date": "2026-12-15",
-   "snip": "At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028. India and some other developing countries have argued that doing so would compromise their ability to participate on equitable terms",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
-   "h": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
-   "link": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-15T10:26:32+05:30",
-   "date": "2026-12-15",
-   "snip": "Retail inflation rose to a more than a two-year high of 6.17% in November on higher food prices, with the reading remaining above the RBI's 6% upper tolerance limit for the second month in a row",
-   "cat": "Economy",
    "gs": "GS3",
    "score": 2
   }
