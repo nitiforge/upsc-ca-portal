@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T04:57:08.272129+05:30",
+ "updated": "2026-12-19T07:59:55.374658+05:30",
  "status": {
-  "PIB": "failed: ParseError",
+  "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
@@ -15,6 +15,78 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351690",
+   "h": "त्रिपुरा कौशल महोत्सव 2026 में 20,000 से अधिक युवाओं ने पंजीकरण कराया; नियोक्ताओं ने 3,000 से अधिक उम्मीदवारों को चुना",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351690",
+   "src": "PIB",
+   "t": "2026-12-19T07:59:28.736986+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351693",
+   "h": "अल्पसंख्यक कार्य मंत्रालय ने पीएमजेवीके की जमीनी निगरानी मजबूत करने के लिए केंद्रीय प्रभारी अधिकारियों के लिए उन्मुखीकरण कार्यक्रम आयोजित किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351693",
+   "src": "PIB",
+   "t": "2026-12-19T07:59:28.736888+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694",
+   "h": "IWAI तथा जम्मू और कश्मीर सरकार ने रिवर क्रूज पर्यटन तथा श्रीनगर वाटर मेट्रो परियोजना की प्रगति की समीक्षा की",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351694",
+   "src": "PIB",
+   "t": "2026-12-19T07:59:28.736748+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
+   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
+   "h": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज महाराष्ट्र के मुंबई में ‘वर्ल्ड हिंदू कांग्रेस – 2026’ को संबोधित किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351745",
+   "src": "PIB",
+   "t": "2026-12-19T07:59:28.735220+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+   "h": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+   "link": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T06:56:23+05:30",
+   "date": "2026-12-19",
+   "snip": "U.S. sanctions Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co. for facilitating Iranian petroleum product trade under Operation Economic Outcast",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "h": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+   "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T06:43:55+05:30",
+   "date": "2026-12-19",
+   "snip": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
   {
    "id": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
    "h": "Clinical Establishments Bill passed in Maharashtra Assembly",
@@ -136,6 +208,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
+   "h": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
+   "link": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T00:51:34+05:30",
+   "date": "2026-12-19",
+   "snip": "Beef prices have remained high at ₹400-₹500 a kg across the State, while mutton costs around ₹1,000 a kg in central Keralam. Traders anticipate a possible rise in chicken prices owing to a demand-supply gap during the festive season",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece",
    "h": "At Asansol’s Chinakuri mine, cheap coal, cheaper lives",
    "link": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece",
@@ -144,6 +228,18 @@
    "date": "2026-12-19",
    "snip": "On the evening of December 13, about 61 miners were buried in the tunnels of a coal mine, hundreds of metres underground, after an explosion in West Bengal’s Paschim Bardhaman district. After five days of rescue operations, 42 bodies have been found. Shrabana Chatterjee stays with the families of victims, mine workers, and rescue teams, to report on the blast and the questions it has raised on safety protocols and the value of human life",
    "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+   "h": "Ethical responsibility of written word assumes greater significance in age of AI and competing narratives: President Droupadi Murmu",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/ethical-responsibility-of-written-word-assumes-greater-significance-in-age-of-ai-and-competing-narratives-president-droupadi-murmu/article71831300.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T00:45:51+05:30",
+   "date": "2026-12-19",
+   "snip": "The President said that one of the many salient features of this festival is its four-language format, bringing Sanskrit, Tamil, English, and French together",
+   "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
   },
@@ -4718,102 +4814,6 @@
    "cat": "Security",
    "gs": "GS3",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
-   "h": "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
-   "link": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece",
-   "src": "The Hindu - Environment",
-   "t": "2026-12-14T18:22:29+05:30",
-   "date": "2026-12-14",
-   "snip": "We regret to observe that the Board has failed in its statutory as well as constitutional duty to protect the environment, says the Bench",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 5
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
-   "h": "French supermarket cyber attack: EU adopts sanctions against Iran",
-   "link": "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-14T18:14:37+05:30",
-   "date": "2026-12-14",
-   "snip": "In November, ‌French officials ​accused Iran’s Revolutionary Guards of responsibility for ⁠the cyberattacks that knocked out commercial refrigerators ‌and freezers across France in October",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/uks-burnham-accuses-russia-of-cyberattack-on-energy-sector-moscow-denies-accusation/article71813324.ece",
-   "h": "U.K.’s Burnham accuses Russia of cyberattack on energy sector; Moscow denies accusation",
-   "link": "https://www.thehindu.com/news/international/uks-burnham-accuses-russia-of-cyberattack-on-energy-sector-moscow-denies-accusation/article71813324.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-14T17:41:00+05:30",
-   "date": "2026-12-14",
-   "snip": "In a newly declassified assessment, Britain's Joint Intelligence Committee said Russia doesn't want war with the West but is likely to intensify hybrid attacks in Europe in 2027.",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/Industry/omniactive-shifts-from-botanical-extracts-to-science-led-product-innovation/article71807799.ece",
-   "h": "OmniActive expands its science-led innovation across consumer health categories",
-   "link": "https://www.thehindu.com/business/Industry/omniactive-shifts-from-botanical-extracts-to-science-led-product-innovation/article71807799.ece",
-   "src": "The Hindu - Science",
-   "t": "2026-12-14T17:15:00+05:30",
-   "date": "2026-12-14",
-   "snip": "Initially focused on botanical extraction and ingredients for eye health, OmniActive has diversified into cognitive health, sleep, stress management, metabolic health, women’s health and sports nutrition.",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/sc-proposes-ex-cji-as-sole-arbitrator-to-resolve-1-lakh-crore-kalyani-inheritance-dispute-as-mediation-fails/article71813725.ece",
-   "h": "Supreme Court proposes ex-CJI as sole arbitrator to resolve ₹1 lakh crore Kalyani inheritance dispute as mediation fails",
-   "link": "https://www.thehindu.com/news/national/sc-proposes-ex-cji-as-sole-arbitrator-to-resolve-1-lakh-crore-kalyani-inheritance-dispute-as-mediation-fails/article71813725.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-14T17:13:52+05:30",
-   "date": "2026-12-14",
-   "snip": "On November 23, the Supreme Court was informed that mediation, by former apex court judge Justice L. Nageswara Rao, to resolve the inheritance dispute has failed",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
-   "h": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
-   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece",
-   "src": "The Hindu - Science",
-   "t": "2026-12-14T17:12:08+05:30",
-   "date": "2026-12-14",
-   "snip": "Scientists argue that in cases such as tiger GFD-22, keeping them alive in dank enclosures is both cruel and is of no conservation value",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-   "h": "Geminid meteor shower to light up night sky on December 13, 14 in India",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece",
-   "src": "The Hindu - Science",
-   "t": "2026-12-14T16:32:59+05:30",
-   "date": "2026-12-14",
-   "snip": "For observers in India, the night of December 13-14 will offer an opportunity to watch the increasing activity while the night of December 14-15 will be particularly important as the predicted maximum occurs at approximately 7.30 p.m. Indian Standard Time on December 14",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349200",
-   "h": "उपराष्ट्रपति, लोक सभा अध्यक्ष एवं अन्य गणमान्य व्यक्तियों ने संसद पर 2001 के आतंकी हमले की 25वीं बरसी पर शहीदों को दी श्रद्धांजलि",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349200",
-   "src": "PIB",
-   "t": "2026-12-14T12:42:26.662505+05:30",
-   "date": "2026-12-14",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
   }
  ]
 }
