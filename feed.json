@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T03:14:06.481002+05:30",
+ "updated": "2026-12-20T05:36:37.601347+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
   "The Hindu - Business": "ok (60)",
-  "Indian Express - India": "failed: HTTPError",
-  "Indian Express - Explained": "failed: HTTPError",
-  "Indian Express - Editorials": "failed: HTTPError",
+  "Indian Express - India": "ok (200)",
+  "Indian Express - Explained": "ok (200)",
+  "Indian Express - Editorials": "ok (200)",
   "The Hindu - Science": "ok (60)",
   "The Hindu - Environment": "ok (60)",
   "PRS India": "failed: HTTPError",
@@ -122,6 +122,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/when-madras-high-court-toyed-with-the-idea-of-having-financial-emergency-declared-in-tamil-nadu/article71835613.ece",
+   "h": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/when-madras-high-court-toyed-with-the-idea-of-having-financial-emergency-declared-in-tamil-nadu/article71835613.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T23:40:43+05:30",
+   "date": "2026-12-19",
+   "snip": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to allocate adequate funds for the judiciary and questioned whether the State was facing a ‘financial emergency’",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
   },
   {
    "id": "https://www.thehindu.com/news/national/karnataka/poor-public-toilets-inadequate-charging-infrastructure-pose-challenges-for-bengalurus-women-auto-drivers/article71814342.ece",
@@ -424,6 +436,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-politics/indian-politicians-expensive-clothes-shoes-watches-controversies-11012817/",
+   "h": "Modi’s shoes to Rahul Gandhi’s jacket: When politicians’ attire became a talking point",
+   "link": "https://indianexpress.com/article/explained/explained-politics/indian-politicians-expensive-clothes-shoes-watches-controversies-11012817/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T19:06:34+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/andhra-pradesh/sri-sathya-sai-district-secures-investments-worth-22529-crore-to-boost-industrial-growth/article71835080.ece",
    "h": "Sri Sathya Sai district secures investments worth ₹22,529 crore to boost industrial growth",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sri-sathya-sai-district-secures-investments-worth-22529-crore-to-boost-industrial-growth/article71835080.ece",
@@ -520,6 +544,30 @@
    "score": 3
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-law/ncpcr-social-media-guidelines-children-age-restrictions-explained-11012812/",
+   "h": "Age restrictions, end to endless scrolling: India’s plan to redesign social media for children",
+   "link": "https://indianexpress.com/article/explained/explained-law/ncpcr-social-media-guidelines-children-age-restrictions-explained-11012812/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T16:42:13+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Society",
+   "gs": "GS1",
+   "score": 4
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/kerala-fish-toxin-ciguatoxin-trevally-poisoning-explained-11012719/",
+   "h": "Suspected in Kerala man’s death, a fish toxin you can’t smell, taste or destroy by cooking",
+   "link": "https://indianexpress.com/article/explained/kerala-fish-toxin-ciguatoxin-trevally-poisoning-explained-11012719/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T15:06:23+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/karnataka/tusker-that-killed-four-persons-in-kodagu-in-karnataka-captured-moved-to-dubare-elephant-camp/article71834192.ece",
    "h": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp",
    "link": "https://www.thehindu.com/news/national/karnataka/tusker-that-killed-four-persons-in-kodagu-in-karnataka-captured-moved-to-dubare-elephant-camp/article71834192.ece",
@@ -528,6 +576,18 @@
    "date": "2026-12-19",
    "snip": "With questions over the circumstances leading to the elephant suddenly going on a rampage, the Minister has directed Forest Department officials and the police to conduct a detailed investigation",
    "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/india/tamil-nadu-ammonia-leak-tiruvallur-ngt-report-migrant-workers-11012604/",
+   "h": "Tamil Nadu had the laws, inspectors and warnings. A new government report reveals how 18 migrant workers died anyway",
+   "link": "https://indianexpress.com/article/india/tamil-nadu-ammonia-leak-tiruvallur-ngt-report-migrant-workers-11012604/",
+   "src": "Indian Express - India",
+   "t": "2026-12-19T14:16:50+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Economy",
    "gs": "GS3",
    "score": 2
   },
@@ -676,6 +736,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-law/hotel-room-tv-copyrighted-music-iprs-licence-11012558/",
+   "h": "Why hotels may need a separate licence to play copyrighted music on room TVs",
+   "link": "https://indianexpress.com/article/explained/explained-law/hotel-room-tv-copyrighted-music-iprs-licence-11012558/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T13:06:15+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
    "id": "https://www.thehindu.com/news/cities/puducherry/film-producer-ravindran-among-three-arrested-in-884-crore-puducherry-dental-college-cyber-fraud/article71829864.ece",
    "h": "Film producer Ravindhar among three arrested in ₹8.84-crore Puducherry Dental College cyber fraud",
    "link": "https://www.thehindu.com/news/cities/puducherry/film-producer-ravindran-among-three-arrested-in-884-crore-puducherry-dental-college-cyber-fraud/article71829864.ece",
@@ -808,6 +880,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-law/rajasthan-ucc-live-in-relationship-rules-registration-penalties-11012031/",
+   "h": "Inside Rajasthan UCC Bill’s sweeping crackdown on live-in relationships",
+   "link": "https://indianexpress.com/article/explained/explained-law/rajasthan-ucc-live-in-relationship-rules-registration-penalties-11012031/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T10:00:56+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 5
+  },
+  {
    "id": "https://www.thehindu.com/news/international/turkiye-wants-to-dispose-of-russian-s-400s-says-defence-minister/article71834002.ece",
    "h": "Turkiye wants to dispose of Russian S-400s, says Defence Minister",
    "link": "https://www.thehindu.com/news/international/turkiye-wants-to-dispose-of-russian-s-400s-says-defence-minister/article71834002.ece",
@@ -868,6 +952,18 @@
    "score": 3
   },
   {
+   "id": "https://indianexpress.com/article/explained/uttar-pradesh-hazardous-chinese-manjha-ban-bill-2026-explained-11012017/",
+   "h": "The deadly business of Chinese manjha: What UP’s proposed law will change",
+   "link": "https://indianexpress.com/article/explained/uttar-pradesh-hazardous-chinese-manjha-ban-bill-2026-explained-11012017/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T07:30:16+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
    "h": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
    "link": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
@@ -880,6 +976,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/opinion/editorials/the-path-to-happiness-get-a-cat-11012069/",
+   "h": "The path to happiness? Get a cat",
+   "link": "https://indianexpress.com/article/opinion/editorials/the-path-to-happiness-get-a-cat-11012069/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-19T06:50:16+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
    "h": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
    "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
@@ -887,6 +995,78 @@
    "t": "2026-12-19T06:43:55+05:30",
    "date": "2026-12-19",
    "snip": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/once-again-a-poor-pollution-report-card-for-delhi-11012061/",
+   "h": "Once again, a poor pollution report card for Delhi",
+   "link": "https://indianexpress.com/article/opinion/editorials/once-again-a-poor-pollution-report-card-for-delhi-11012061/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-19T06:40:48+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 6
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-health/air-pollution-health-effects-lung-cancer-heart-disease-dementia-11011824/",
+   "h": "Lung cancer in non-smokers, heart disease, dementia: What air pollution may be doing to your body",
+   "link": "https://indianexpress.com/article/explained/explained-health/air-pollution-health-effects-lung-cancer-heart-disease-dementia-11011824/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T06:30:09+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/trade-deals-with-us-eu-canada-ring-fence-the-indian-farmer-11012067/",
+   "h": "Trade deals with US, EU, Canada ring-fence the Indian farmer",
+   "link": "https://indianexpress.com/article/opinion/editorials/trade-deals-with-us-eu-canada-ring-fence-the-indian-farmer-11012067/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-19T06:20:07+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-economics/chinakuri-mine-blast-coal-india-privatisation-safety-risks-11011919/",
+   "h": "Bengal mine blast: The cost of handing old coal mines to private operators",
+   "link": "https://indianexpress.com/article/explained/explained-economics/chinakuri-mine-blast-coal-india-privatisation-safety-risks-11011919/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-19T06:00:46+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/india/horizon-europe-framework-fta-plus-india-to-get-eu-fund-for-research-innovation-from-jan-11012140/",
+   "h": "Horizon Europe Framework: €93.5 bn EU fund opens doors to Indian research and innovation",
+   "link": "https://indianexpress.com/article/india/horizon-europe-framework-fta-plus-india-to-get-eu-fund-for-research-innovation-from-jan-11012140/",
+   "src": "Indian Express - India",
+   "t": "2026-12-19T05:24:10+05:30",
+   "date": "2026-12-19",
+   "snip": "",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/india/antiquities-returned-by-us-less-than-100-years-old-archaeological-survey-of-india-report-11012121/",
+   "h": "Only a quarter of over 650 ‘antiquities’ returned by US are antiquities: ASI report",
+   "link": "https://indianexpress.com/article/india/antiquities-returned-by-us-less-than-100-years-old-archaeological-survey-of-india-report-11012121/",
+   "src": "Indian Express - India",
+   "t": "2026-12-19T04:41:05+05:30",
+   "date": "2026-12-19",
+   "snip": "",
    "cat": "Economy",
    "gs": "GS3",
    "score": 2
@@ -1214,6 +1394,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 4
+  },
+  {
+   "id": "https://indianexpress.com/article/india/congress-to-raise-nationwide-tribal-anger-electoral-process-assault-inflation-in-shortest-winter-session-11011917/",
+   "h": "Will raise tribal unrest, inflation, electoral discrepancies during Winter Session: Congress",
+   "link": "https://indianexpress.com/article/india/congress-to-raise-nationwide-tribal-anger-electoral-process-assault-inflation-in-shortest-winter-session-11011917/",
+   "src": "Indian Express - India",
+   "t": "2026-12-18T21:04:49+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351526",
@@ -1646,6 +1838,42 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-politics/jammu-kashmir-assembly-five-nominated-members-lg-manoj-sinha-explained-11011490/",
+   "h": "J&K Assembly nomination row: Why parties are opposing the L-G’s five picks",
+   "link": "https://indianexpress.com/article/explained/explained-politics/jammu-kashmir-assembly-five-nominated-members-lg-manoj-sinha-explained-11011490/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T16:10:10+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-economics/solar-stocks-fall-waaree-premier-energies-supply-glut-pm-surya-ghar-11011389/",
+   "h": "Why solar shares crashed even though stock market is up",
+   "link": "https://indianexpress.com/article/explained/explained-economics/solar-stocks-fall-waaree-premier-energies-supply-glut-pm-surya-ghar-11011389/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T14:59:09+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/",
+   "h": "Mekedatu survey, project in Amrabad reserve among proposals recommended by wildlife panel",
+   "link": "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/",
+   "src": "Indian Express - India",
+   "t": "2026-12-18T14:39:49+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351245",
@@ -2104,6 +2332,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/ak-203-sher-indigenous-assault-rifle-india-11010922/",
+   "h": "India’s own Kalashnikov: The making of the AK-203 ‘SHER’",
+   "link": "https://indianexpress.com/article/explained/ak-203-sher-indigenous-assault-rifle-india-11010922/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T10:35:46+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade/article71829862.ece",
    "h": "Rupee rises 12 paise to 92.15 against U.S. dollar in early trade",
    "link": "https://www.thehindu.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade/article71829862.ece",
@@ -2224,6 +2464,30 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-economics/reliance-birla-take-control-of-lt-am-naik-11010634/",
+   "h": "How Reliance, Birla tried to take control of L&T, and how it fought back",
+   "link": "https://indianexpress.com/article/explained/explained-economics/reliance-birla-take-control-of-lt-am-naik-11010634/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T07:25:43+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-sci-tech/bitcoin-risk-from-quantum-computing-11010327/",
+   "h": "Bitcoin has fallen 42%. Why quantum computing poses a threat to crypto",
+   "link": "https://indianexpress.com/article/explained/explained-sci-tech/bitcoin-risk-from-quantum-computing-11010327/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T07:24:15+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
    "id": "https://www.thehindu.com/news/international/daily-quiz-on-thirteenth-amendment-in-the-united-states/article71829648.ece",
    "h": "Daily Quiz: On Thirteenth Amendment in the United States",
    "link": "https://www.thehindu.com/news/international/daily-quiz-on-thirteenth-amendment-in-the-united-states/article71829648.ece",
@@ -2234,6 +2498,78 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/in-chhattisgarh-adivasi-discontent-calls-for-a-listening-state-11010559/",
+   "h": "In Chhattisgarh, Adivasi discontent calls for a listening state",
+   "link": "https://indianexpress.com/article/opinion/editorials/in-chhattisgarh-adivasi-discontent-calls-for-a-listening-state-11010559/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-18T06:55:42+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/why-so-many-words-of-the-year-in-2026-the-dictionary-is-looking-for-meaning-11010560/",
+   "h": "Why so many ‘words of the year’? In 2026, the dictionary is looking for meaning",
+   "link": "https://indianexpress.com/article/opinion/editorials/why-so-many-words-of-the-year-in-2026-the-dictionary-is-looking-for-meaning-11010560/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-18T06:40:43+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 4
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/bold-shift-in-indias-trade-policy-requires-reform-at-home-11010554/",
+   "h": "Bold shift in India’s trade policy requires reform at home",
+   "link": "https://indianexpress.com/article/opinion/editorials/bold-shift-in-indias-trade-policy-requires-reform-at-home-11010554/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-18T06:14:03+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 5
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-law/allahabad-hc-nsa-detention-dm-medha-roopam-powers-satyam-verma-11010093/",
+   "h": "Can HC take away a district magistrate’s detention powers? What the law says",
+   "link": "https://indianexpress.com/article/explained/explained-law/allahabad-hc-nsa-detention-dm-medha-roopam-powers-satyam-verma-11010093/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T06:06:18+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-trade-deal-eu-regulations-cbam-tariff-gains-11010494/",
+   "h": "EU deal done, how India plans to deal with the bloc’s rising regulations",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-trade-deal-eu-regulations-cbam-tariff-gains-11010494/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T06:01:14+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-economics/arvind-panagariya-india-trade-deals-us-uk-eu-canada-11010491/",
+   "h": "$7.5 trillion market opens up, now industry must deliver: Arvind Panagariya",
+   "link": "https://indianexpress.com/article/explained/explained-economics/arvind-panagariya-india-trade-deals-us-uk-eu-canada-11010491/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-18T06:00:08+05:30",
+   "date": "2026-12-18",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
@@ -2992,6 +3328,30 @@
    "score": 5
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-law/why-intellectual-property-rights-cases-come-to-delhi-hc-11010214/",
+   "h": "Why many intellectual property rights cases come to Delhi HC, when they can be turned away",
+   "link": "https://indianexpress.com/article/explained/explained-law/why-intellectual-property-rights-cases-come-to-delhi-hc-11010214/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T18:25:57+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-global/5-highlights-g20-summit-miami-trump-climate-ai-11010172/",
+   "h": "5 highlights from the G20 Summit in Miami, from AI to no mention of climate change",
+   "link": "https://indianexpress.com/article/explained/explained-global/5-highlights-g20-summit-miami-trump-climate-ai-11010172/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T18:07:53+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 7
+  },
+  {
    "id": "https://www.thehindu.com/business/Industry/textile-exporters-seek-policy-certainty-to-cash-in-on-trade-pacts/article71826739.ece",
    "h": "Textile exporters seek policy certainty to cash in on trade pacts",
    "link": "https://www.thehindu.com/business/Industry/textile-exporters-seek-policy-certainty-to-cash-in-on-trade-pacts/article71826739.ece",
@@ -3026,6 +3386,42 @@
    "cat": "Economy",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-sports/hockey-2032-olympics-ioc-review-cost-digital-engagement-11009779/",
+   "h": "Cost vs clicks: Why hockey is on the chopping block for 2032 Olympics",
+   "link": "https://indianexpress.com/article/explained/explained-sports/hockey-2032-olympics-ioc-review-cost-digital-engagement-11009779/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T14:28:30+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-sci-tech/china-first-satellite-weapon-test-space-details-impact-11009731/",
+   "h": "Chinese satellite fires at Earth-launched missile: Does the test signal a new space arms race?",
+   "link": "https://indianexpress.com/article/explained/explained-sci-tech/china-first-satellite-weapon-test-space-details-impact-11009731/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T13:32:16+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 5
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-global/indians-arrested-nvidia-theft-ai-chip-smuggling-11009702/",
+   "h": "Two Indians held over $200-mn chip theft: Why are Nvidia GPUs so sought after?",
+   "link": "https://indianexpress.com/article/explained/explained-global/indians-arrested-nvidia-theft-ai-chip-smuggling-11009702/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T13:28:25+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-charitable-trust-to-mobilise-donations-for-strengthening-govt-schools/article71822730.ece",
@@ -3088,6 +3484,18 @@
    "score": 4
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-from-cars-to-liquor-what-can-get-cheaper-in-india-11009567/",
+   "h": "Chocolates, wine, luxury cars: What could cost less after India-EU trade deal",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-from-cars-to-liquor-what-can-get-cheaper-in-india-11009567/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T12:32:56+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
    "id": "https://www.thehindu.com/business/nasscom-welcomes-provisions-under-indiaeu-fta-for-mobility-of-skilled-professionals/article71824385.ece",
    "h": "NASSCOM welcomes provisions under India–EU FTA for mobility of skilled professionals",
    "link": "https://www.thehindu.com/business/nasscom-welcomes-provisions-under-indiaeu-fta-for-mobility-of-skilled-professionals/article71824385.ece",
@@ -3122,6 +3530,18 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-climate/cold-day-difference-cold-wave-imd-north-india-11009475/",
+   "h": "Why Punjab is experiencing ‘cold days’ and how they differ from a cold wave",
+   "link": "https://indianexpress.com/article/explained/explained-climate/cold-day-difference-cold-wave-imd-north-india-11009475/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T11:11:53+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-pushes-to-expand-weapons-production-during-factory-visit-says-kcna/article71825747.ece",
@@ -3230,6 +3650,66 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/rjd-congress-alliance-on-the-brink-signals-larger-political-shifts-11009079/",
+   "h": "RJD-Congress alliance on the brink signals larger political shifts",
+   "link": "https://indianexpress.com/article/opinion/editorials/rjd-congress-alliance-on-the-brink-signals-larger-political-shifts-11009079/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-17T06:55:30+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/why-should-the-young-have-all-the-fun-11009080/",
+   "h": "Why should the young have all the fun?",
+   "link": "https://indianexpress.com/article/opinion/editorials/why-should-the-young-have-all-the-fun-11009080/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-17T06:42:32+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/opinion/editorials/workers-safety-first-asansol-tragedy-calls-for-mining-reform-11009076/",
+   "h": "Workers’ safety first: Asansol tragedy calls for mining reform",
+   "link": "https://indianexpress.com/article/opinion/editorials/workers-safety-first-asansol-tragedy-calls-for-mining-reform-11009076/",
+   "src": "Indian Express - Editorials",
+   "t": "2026-12-17T06:37:02+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/used-car-rules-india-morth-ownership-transfer-vahan-portal-11008997/",
+   "h": "Buying or selling a used car? How new government rules promise easier process",
+   "link": "https://indianexpress.com/article/explained/used-car-rules-india-morth-ownership-transfer-vahan-portal-11008997/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T06:00:51+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862/",
+   "h": "New government in Israel: Easy wins, hard questions, and an image to repair",
+   "link": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-17T06:00:32+05:30",
+   "date": "2026-12-17",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
@@ -3760,6 +4240,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-economics/india-trade-deals-us-eu-canada-trade-policy-shift-11008932/",
+   "h": "India-EU FTA: Five takeaways from India’s three trade agreements in one week",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-trade-deals-us-eu-canada-trade-policy-shift-11008932/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T21:04:36+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
    "id": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
    "h": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
    "link": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
@@ -3806,6 +4298,18 @@
    "cat": "Science & Tech",
    "gs": "GS3",
    "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/india/tribal-women-forced-to-do-sit-ups-for-collecting-wood-in-mp-balaghat-forest-probe-ordered-11008596/",
+   "h": "Five tribal women made to do sit-ups for collecting wood in Madhya Pradesh’s Balaghat forest; probe ordered",
+   "link": "https://indianexpress.com/article/india/tribal-women-forced-to-do-sit-ups-for-collecting-wood-in-mp-balaghat-forest-probe-ordered-11008596/",
+   "src": "Indian Express - India",
+   "t": "2026-12-16T17:11:07+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350139",
@@ -4024,6 +4528,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-trade-deal-exports-tariffs-eu-regulations-11008454/",
+   "h": "India-EU FTA signed: What India gains, and the one major concern",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-eu-fta-trade-deal-exports-tariffs-eu-regulations-11008454/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T16:14:15+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece",
    "h": "‘Dimagi Naxals’ won't succeed: CM Sai after protestors vandalise Chhattisgarh Assembly",
    "link": "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece",
@@ -4168,6 +4684,18 @@
    "score": 3
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-economics/nitrogen-fertilisers-haber-bosch-process-population-urbanisation-11008070/",
+   "h": "How one element helped fuel the global population boom and the rise of big cities",
+   "link": "https://indianexpress.com/article/explained/explained-economics/nitrogen-fertilisers-haber-bosch-process-population-urbanisation-11008070/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T13:55:18+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/maharashtra/cjps-abhijeet-dipke-appears-before-mumbai-police-for-questioning-over-october-2-protest/article71821205.ece",
    "h": "CJP’s Abhijeet Dipke appears before Mumbai Police for questioning over October 2 protest",
    "link": "https://www.thehindu.com/news/national/maharashtra/cjps-abhijeet-dipke-appears-before-mumbai-police-for-questioning-over-october-2-protest/article71821205.ece",
@@ -4192,6 +4720,30 @@
    "score": 3
   },
   {
+   "id": "https://indianexpress.com/article/india/madhya-pradesh-elephants-cremation-legal-battle-supreme-court-11008001/",
+   "h": "In Madhya Pradesh, an elephant’s cremation has triggered a legal battle. Now, the Supreme Court has stepped in",
+   "link": "https://indianexpress.com/article/india/madhya-pradesh-elephants-cremation-legal-battle-supreme-court-11008001/",
+   "src": "Indian Express - India",
+   "t": "2026-12-16T12:47:23+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-global/jensen-huang-nvidia-scandal-timeline-affairs-chips-megaspeed-china-11007923/",
+   "h": "Jensen Huang scandal: As more affairs emerge, a timeline of revelations, denials",
+   "link": "https://indianexpress.com/article/explained/explained-global/jensen-huang-nvidia-scandal-timeline-affairs-chips-megaspeed-china-11007923/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T12:16:32+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
    "h": "G-20 leaders adopt Doral Declaration; urge deregulation, freer trade and counter-terrorism action",
    "link": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
@@ -4202,6 +4754,18 @@
    "cat": "Economy",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-sci-tech/aadhaar-post-quantum-cryptography-ai-uidai-security-upgrade-11007767/",
+   "h": "Why India is rushing to upgrade Aadhaar’s security, and what it means for you",
+   "link": "https://indianexpress.com/article/explained/explained-sci-tech/aadhaar-post-quantum-cryptography-ai-uidai-security-upgrade-11007767/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T10:45:05+05:30",
+   "date": "2026-12-16",
+   "snip": "",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 4
   },
   {
    "id": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
@@ -4228,592 +4792,28 @@
    "score": 2
   },
   {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349965",
-   "h": "रक्षा मंत्री रक्षा संपदा संगठन के शताब्दी समारोह में शामिल होंगे",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349965",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467679+05:30",
+   "id": "https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-negotiations17-percent-tariff-piyush-goyal-11007408/",
+   "h": "India-US trade deal: Farm shield, $500-billion goal, 17% tariff or less",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-negotiations17-percent-tariff-piyush-goyal-11007408/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T06:30:35+05:30",
    "date": "2026-12-16",
    "snip": "",
    "cat": "Polity",
    "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349945",
-   "h": "मदिरा की लत से सम्मानजनक आजीविका तक",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349945",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467667+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349923",
-   "h": "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान से मिले जम्मू-कश्मीर के कृषि मंत्री; बागवानी क्षेत्र के विकास से जुड़े मुद्दों पर हुई चर्चा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349923",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467653+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350007",
-   "h": "पांच केंद्र शासित प्रदेशों में आरडीएसएस और पीएम सूर्य घर मुफ्त बिजली योजना की प्रगति की समीक्षा की गई",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350007",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467636+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994",
-   "h": "भारत सरकार और एडीबी ने कर्नाटक में ग्रामीण सड़कों में सुधार और त्रिपुरा में किफायती स्वच्छ बिजली उपलब्ध कराने के लिए 51.683 करोड़ डॉलर के ऋण समझौतों पर हस्ताक्षर किए",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467619+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350006",
-   "h": "युवा भारत को डाक सेवाओं की दुनिया से जोड़ने के डाक विभाग ने 'एक दिन के लिए डाकिया' पहल शुरू की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350006",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467601+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349939",
-   "h": "प्रधानमंत्री श्री नरेंद्र मोदी के नेतृत्व में राष्ट्रहित और किसान हित सर्वोपरि, डील में किसान हित सुरक्षित एवं संरक्षित- श्री शिवराज सिंह चौहान",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349939",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467584+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350015",
-   "h": "केंद्रीय मंत्री डॉ. मनसुख मांडविया ने हर जिले और शिक्षण संस्थान तक 'माई भारत' और राष्ट्रीय स्वयं सेवा योजना (एनएसएस) की पहुंच को मजबूत करने का आह्वान किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350015",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467566+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020",
-   "h": "अमेरिका भारत की जेनेरिक दवाओं और फार्मास्यूटिकल सामग्रियों को टैरिफ-मुक्त पहुँच की सुविधा जारी रखेगा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467549+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350003",
-   "h": "पूर्वोत्तर क्षेत्र विकास मंत्रालय (डोनर) गरीबी से लगभग 50 करोड़ लोगों को बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाएगा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350003",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467533+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350036",
-   "h": "केंद्रीय मंत्री श्री नितिन गडकरी ने कहा: प्रौद्योगिकी आधारित मोबिलिटी से रोजगार और स्वरोजगार के नए अवसर खुल रहे हैं",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350036",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467517+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350016",
-   "h": "भारतीय डाक एवं दूरसंचार लेखा और वित्त सेवा (आईपी एंड टीएएफएस) ने 52वां स्थापना दिवस ‘संचार लेखा दिवस 2026’ के रूप में मनाया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350016",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467500+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350017",
-   "h": "सीसीआई ने एनबी होल्डिंग्स कॉर्पोरेशन द्वारा जियो क्रेडिट लिमिटेड में 49.90% तक शेयरधारिता के अधिग्रहण को प्रतिभूतियों की सदस्यता के माध्यम से स्वीकृति दी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350017",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467481+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350005",
-   "h": "सीसीआई ने नोवो होल्डिंग्स ए/एस और अगस्त्य कैपिटल इंडिया ग्रोथ फंड द्वारा ट्रॉपिकल एग्रो सिस्टम इंडिया (प्राइवेट) लिमिटेड और जेयू एग्री साइंसेज प्राइवेट लिमिटेड की कुछ शेयरधारिता के अधिग्रहण और अन्य संबंधित लेनदेन को स्वीकृति दी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350005",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467459+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
-   "h": "केंद्रीय मंत्री श्री सी. आर. पाटिल ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें जल व स्वच्छता की भूमिका को रेखांकित किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467436+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986",
-   "h": "भारत की राष्ट्रपति 16 से 24 दिसंबर, 2026 तक तमिलनाडु, पुडुचेरी और तेलंगाना का दौरा करेंगी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467416+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
-   "h": "360वें प्रकाश पर्व के लिए भारतीय रेल की विशेष तैयारी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467400+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
-   "h": "पर्यटन मंत्रालय ने चीन के हाइकोउ में आयोजित चीन इंटरनेशनल ट्रैवल मार्ट (सीआईटीएम) 2026 में हिस्सा लिया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.467378+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
-   "h": "भारतीय रेलवे ने यात्रियों की सुविधा के लिए प्रमुख मार्गों पर 22 विशेष ट्रेन ट्रिप्स की व्यवस्था की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.466786+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
-   "h": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
-   "src": "PIB",
-   "t": "2026-12-16T05:22:22.466516+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-   "h": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-   "link": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-16T05:02:23+05:30",
-   "date": "2026-12-16",
-   "snip": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean Eric Pacquet",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece",
-   "h": "Russian missile attack on Kyiv kills seven: Mayor Vitali Klitschko mayor",
-   "link": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-16T03:50:27+05:30",
-   "date": "2026-12-16",
-   "snip": "He reported ‘damage to essential infrastructure’ and heating cuts in two districts",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece",
-   "h": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
-   "link": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-16T03:21:48+05:30",
-   "date": "2026-12-16",
-   "snip": "U.S. President Donald Trump has made it clear that his hosting duties at his Miami-area golf club have been focused on Xi Jinping despite their friction over trade and global conflicts",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/Delhi/our-focus-is-on-prevention-rather-than-cure-says-cm-while-launching-heath-schemes/article71818245.ece",
-   "h": "Our focus is on prevention rather than cure, says CM while launching heath schemes",
-   "link": "https://www.thehindu.com/news/cities/Delhi/our-focus-is-on-prevention-rather-than-cure-says-cm-while-launching-heath-schemes/article71818245.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T02:02:38+05:30",
-   "date": "2026-12-16",
-   "snip": "Our focus is on prevention rather than cure, says CM while launching heath schemes",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/Economy//article71818525.ece",
-   "h": "Rabi crops face bigger El Niño threat as farm stress deepens",
-   "link": "https://www.thehindu.com/business/Economy//article71818525.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-16T01:36:27+05:30",
-   "date": "2026-12-16",
-   "snip": "With farm incomes and rural consumption facing mounting risks, farmers’ organisations and industry players are looking to the Union Budget for higher agricultural allocations and targeted relief to cushion the impact of weather-related losses",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
-   "h": "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
-   "link": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T01:15:57+05:30",
-   "date": "2026-12-16",
-   "snip": "Justice Amit Mahajan observed that the court's October 29 order was very clear that if the two show-cause notices to the athlete are decided after two weeks, the decision would be kept in abeyance till January 20",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/Delhi/cabinet-revises-circle-rates-by-up-to-20-plans-colony-wise-survey/article71818658.ece",
-   "h": "Cabinet revises circle rates by up to 20%, plans colony-wise survey",
-   "link": "https://www.thehindu.com/news/cities/Delhi/cabinet-revises-circle-rates-by-up-to-20-plans-colony-wise-survey/article71818658.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T01:11:08+05:30",
-   "date": "2026-12-16",
-   "snip": "Circle rate for agricultural land also raised from ₹53 lakh to ₹2 crore per acre; aim to bring the govt. valuation of properties closer to their actual market value, says CM Gupta",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece",
-   "h": "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
-   "link": "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T01:06:01+05:30",
-   "date": "2026-12-16",
-   "snip": "The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/lead/climate-justice-must-begin-with-the-rights-of-children/article71819044.ece",
-   "h": "Climate justice must begin with the rights of children",
-   "link": "https://www.thehindu.com/opinion/lead/climate-justice-must-begin-with-the-rights-of-children/article71819044.ece",
-   "src": "The Hindu - Environment",
-   "t": "2026-12-16T00:51:24+05:30",
-   "date": "2026-12-16",
-   "snip": "For India’s children, climate change is already here, constraining their opportunities to learn and grow",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/121-senior-registration-department-officers-face-disciplinary-proceedings-76-still-in-service/article71817707.ece",
-   "h": "121 senior Registration Department officers face disciplinary proceedings; 76 still in service",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/121-senior-registration-department-officers-face-disciplinary-proceedings-76-still-in-service/article71817707.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T00:37:25+05:30",
-   "date": "2026-12-16",
-   "snip": "Nearly one-fifth of the department’s sanctioned posts remain vacant, according to information obtained under the Right to Information (RTI) Act",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/veeramani-of-gem-granites-had-purchased-11788-kg-of-gold-for-investment-purposes-prakash-kanniah-tells-madras-high-court/article71818297.ece",
-   "h": "Veeramani of ‘Gem Granites’ had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/veeramani-of-gem-granites-had-purchased-11788-kg-of-gold-for-investment-purposes-prakash-kanniah-tells-madras-high-court/article71818297.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T00:36:46+05:30",
-   "date": "2026-12-16",
-   "snip": "Justice N. Ramesh also told that Veeramani, facing multiple child sexual assault cases, had recently written a letter to the Special Judge for POCSO cases in Chennai regarding the purchase of bullion",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
-   "h": "Mend the farm: on November’s retail inflation",
-   "link": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-16T00:30:02+05:30",
-   "date": "2026-12-16",
-   "snip": "Inflation may remain above RBI’s upper tolerance limit in the near term",
-   "cat": "Economy",
-   "gs": "GS3",
    "score": 5
   },
   {
-   "id": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
-   "h": "Stress test: on India and the Azure outage",
-   "link": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-16T00:22:30+05:30",
+   "id": "https://indianexpress.com/article/explained/explained-health/nipah-telangana-virus-spread-new-states-11007291/",
+   "h": "Nipah in Telangana: Is the virus spreading and forming new hotspots?",
+   "link": "https://indianexpress.com/article/explained/explained-health/nipah-telangana-virus-spread-new-states-11007291/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-16T06:20:42+05:30",
    "date": "2026-12-16",
-   "snip": "India must adopt a mixed-ownership computing economy",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
-   "h": "Climate’s impact on seasonal migration in Maharashtra",
-   "link": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T00:13:29+05:30",
-   "date": "2026-12-16",
-   "snip": "As the climate crisis intensifies, seasonal migration may become more pronounced, making it increasingly urgent for both traditional destinations and emerging ones, including cities and industrial zones, to recognise migrant workers’ climate vulnerabilities",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece",
-   "h": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-16T00:05:24+05:30",
-   "date": "2026-12-16",
-   "snip": "Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
-   "h": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
-   "link": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-15T23:45:09+05:30",
-   "date": "2026-12-15",
-   "snip": "The study found declining institutional oversight as visits to prisons and other institutions fell from 117 in 2023-24 to 40 in 2025-26; staff shortages have further weakened investigations, the report suggested that across 23 SHRCs, investigation wings faced nearly 50% vacancies",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece",
-   "h": "Encounter with elephants killed 89 people in Assam in 2026",
-   "link": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece",
-   "src": "The Hindu - Environment",
-   "t": "2026-12-15T23:44:01+05:30",
-   "date": "2026-12-15",
-   "snip": "Forest Minister Jayanta Mallabaruah says 1,809 houses were damaged in human-elephant conflicts",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece",
-   "h": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi",
-   "link": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-15T23:15:23+05:30",
-   "date": "2026-12-15",
-   "snip": "The Prime Minister chaired the first leaders’ summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit here",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
-   "h": "HDFC Bank appoints three new independent directors to its board",
-   "link": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-15T23:03:37+05:30",
-   "date": "2026-12-15",
-   "snip": "The bank's Governance, Nomination and Remuneration Committee (GNRC), at its meeting on December 14, recommended the appointment of Bharat Anand, Anshula Kant and Shanti Lal Jain as independent directors, HDFC Bank said in a regulatory filing",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
-   "h": "SEBI proposes uniform dormancy rules for demat, trading accounts",
-   "link": "https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-15T22:51:28+05:30",
-   "date": "2026-12-15",
-   "snip": "The proposals are aimed at bringing uniformity in the classification of dormant demat and trading accounts, simplifying compliance for intermediaries and strengthening safeguards against fraud and misuse",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/israel-seeks-reset-with-eu-top-diplomat-vows-action-on-settlers/article71819585.ece",
-   "h": "Israel seeks reset with EU top diplomat, vows action on settlers",
-   "link": "https://www.thehindu.com/news/international/israel-seeks-reset-with-eu-top-diplomat-vows-action-on-settlers/article71819585.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-15T22:35:45+05:30",
-   "date": "2026-12-15",
-   "snip": "In a drastic shift in tone, Foreign Minister Yair Lapid acknowledged legitimate criticism over extremist Israeli settlers’ rampant violence against Palestinians in the occupied West Bank",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
-   "h": "India must accord gold strategic mineral status to unlock mining potential: WGC",
-   "link": "https://www.thehindu.com/business/markets/india-must-accord-gold-strategic-mineral-status-to-unlock-mining-potential-wgc/article71817940.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-15T22:35:30+05:30",
-   "date": "2026-12-15",
-   "snip": "India imports about 650-800 tonnes of gold annually, with its import bill touching an estimated $71.98 billion in FY26. Domestic mine production remains a meagre 1.6 tonnes annually, accounting for less than 1% of global exploration spending.",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece",
-   "h": "Textile industry optimistic of higher market presence in the U.S. with trade agreement",
-   "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-optimistic-of-higher-market-presence-in-the-us-with-trade-agreement/article71819353.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-15T21:58:18+05:30",
-   "date": "2026-12-15",
    "snip": "",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/german-far-right-state-leader-to-establish-remigration-office/article71818964.ece",
-   "h": "German far-right state leader to establish ‘remigration’ office",
-   "link": "https://www.thehindu.com/news/international/german-far-right-state-leader-to-establish-remigration-office/article71818964.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-15T20:23:06+05:30",
-   "date": "2026-12-15",
-   "snip": "The anti-immigration and anti-Islam party, which promised ‘deportations from minute one’ on the campaign trail, will immediately set up a ‘coordination office for remigration’ in the state leader's office, the Governor said",
    "cat": "Polity",
    "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece",
-   "h": "EU lawmakers push for broader weakening of emission targets for cars",
-   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/eu-lawmakers-push-for-broader-weakening-of-emission-targets-for-cars/article71818479.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-15T19:19:06+05:30",
-   "date": "2026-12-15",
-   "snip": "Under pressure from an industry facing fierce competition from China, the commission suggested last year that the envisaged 100% cut in tailpipe emissions by 2035 be lowered to 90%, opening the door to the continued sale of some polluting vehicles.",
-   "cat": "Environment",
-   "gs": "GS3",
    "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
-   "h": "Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal announcement",
-   "link": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-15T16:28:43+05:30",
-   "date": "2026-12-15",
-   "snip": "In the coming months, the U.S. and India expect to undertake their respective domestic processes to prepare the agreement for signature and entry into force, the U.S. Embassy in India said in a readout on Tuesday",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/videos/india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the-hindu-editorial/article71817685.ece",
-   "h": "India-Canada relations: Can new agreements put past tensions to rest? | The Hindu Editorial",
-   "link": "https://www.thehindu.com/videos/india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the-hindu-editorial/article71817685.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-15T15:57:43+05:30",
-   "date": "2026-12-15",
-   "snip": "India and Canada are moving towards a major diplomatic reset under Prime Ministers Narendra Modi and Mark Carney, with agreements covering trade, defence, energy, security and mobility. The proposed Comprehensive Economic Partnership Agreement (CEPA), expected to be signed in 2027, could eliminate tariffs on nearly all goods and potentially double bilateral trade from around $30 billion.",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-   "h": "U.S. interim deal: extension of tariff free access a positive for Indian pharma",
-   "link": "https://www.thehindu.com/business/us-interim-deal-extension-of-tariff-free-access-a-positive-for-indian-pharma/article71817306.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-15T15:37:09+05:30",
-   "date": "2026-12-15",
-   "snip": "India’s pharma exports to the U.S. stood at $9.46 billion in FY26, accounting for more than 30% of the total pharma exports",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/op-ed/climate-equity-abroad-but-displacement-at-home/article71815021.ece",
-   "h": "Climate equity abroad but displacement at home",
-   "link": "https://www.thehindu.com/opinion/op-ed/climate-equity-abroad-but-displacement-at-home/article71815021.ece",
-   "src": "The Hindu - Environment",
-   "t": "2026-12-15T13:36:52+05:30",
-   "date": "2026-12-15",
-   "snip": "India’s global climate justice demands sound hollow when its local communities face dispossession and displacement",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
   }
  ]
 }
