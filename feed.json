@@ -1,20 +1,44 @@
 {
- "updated": "2026-12-20T05:36:37.601347+05:30",
+ "updated": "2026-12-20T10:29:29.852273+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
   "The Hindu - Business": "ok (60)",
-  "Indian Express - India": "ok (200)",
-  "Indian Express - Explained": "ok (200)",
-  "Indian Express - Editorials": "ok (200)",
+  "Indian Express - India": "failed: HTTPError",
+  "Indian Express - Explained": "failed: HTTPError",
+  "Indian Express - Editorials": "failed: HTTPError",
   "The Hindu - Science": "ok (60)",
   "The Hindu - Environment": "ok (60)",
   "PRS India": "failed: HTTPError",
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
+   "h": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+   "link": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-20T09:48:56+05:30",
+   "date": "2026-12-20",
+   "snip": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the earliest”",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/man-moves-kerala-high-court-to-trace-intellectually-challenged-son-who-went-missing-during-sabarimala-pilgrimage/article71835996.ece",
+   "h": "Man moves Kerala High Court to trace intellectually challenged son who went missing during Sabarimala pilgrimage",
+   "link": "https://www.thehindu.com/news/national/kerala/man-moves-kerala-high-court-to-trace-intellectually-challenged-son-who-went-missing-during-sabarimala-pilgrimage/article71835996.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-20T00:57:21+05:30",
+   "date": "2026-12-20",
+   "snip": "The 26-year-old went missing on a train journey during the pilgrimage",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
    "h": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
@@ -145,6 +169,18 @@
    "snip": "Several women auto drivers said they were often denied access to toilets inside malls and restaurants, while poorly maintained public facilities forced them to restrict water consumption or return home to use the toilet, disrupting their work.",
    "cat": "Society",
    "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/karnataka/capturing-and-taming-conflict-elephants-is-an-important-option-ecologist-raman-sukumar/article71835843.ece",
+   "h": "Capturing and taming conflict elephants is an important option: Ecologist Raman Sukumar",
+   "link": "https://www.thehindu.com/news/national/karnataka/capturing-and-taming-conflict-elephants-is-an-important-option-ecologist-raman-sukumar/article71835843.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-19T22:58:29+05:30",
+   "date": "2026-12-19",
+   "snip": "Ecologist Raman Sukumar says the animal population has reached its carrying capacity in parts of Karnataka",
+   "cat": "Economy",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -4720,6 +4756,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
+   "h": "Climate’s impact on seasonal migration in Maharashtra",
+   "link": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece",
+   "src": "The Hindu - Environment",
+   "t": "2026-12-16T13:30:41+05:30",
+   "date": "2026-12-16",
+   "snip": "As the climate crisis intensifies, seasonal migration may become more pronounced, making it increasingly urgent for both traditional destinations and emerging ones, including cities and industrial zones, to recognise migrant workers’ climate vulnerabilities",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
    "id": "https://indianexpress.com/article/india/madhya-pradesh-elephants-cremation-legal-battle-supreme-court-11008001/",
    "h": "In Madhya Pradesh, an elephant’s cremation has triggered a legal battle. Now, the Supreme Court has stepped in",
    "link": "https://indianexpress.com/article/india/madhya-pradesh-elephants-cremation-legal-battle-supreme-court-11008001/",
@@ -4766,54 +4814,6 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
-   "h": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
-   "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
-   "src": "The Hindu - Science",
-   "t": "2026-12-16T09:29:50+05:30",
-   "date": "2026-12-16",
-   "snip": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
-   "h": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
-   "link": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-16T07:45:17+05:30",
-   "date": "2026-12-16",
-   "snip": "“I believe that Putin wants to make a deal; I don’t believe that Zelenskyy wants to make a deal. Now, I may be wrong, but I just don’t believe it,” says Donald Trump",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-negotiations17-percent-tariff-piyush-goyal-11007408/",
-   "h": "India-US trade deal: Farm shield, $500-billion goal, 17% tariff or less",
-   "link": "https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-negotiations17-percent-tariff-piyush-goyal-11007408/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-16T06:30:35+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 5
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-health/nipah-telangana-virus-spread-new-states-11007291/",
-   "h": "Nipah in Telangana: Is the virus spreading and forming new hotspots?",
-   "link": "https://indianexpress.com/article/explained/explained-health/nipah-telangana-virus-spread-new-states-11007291/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-16T06:20:42+05:30",
-   "date": "2026-12-16",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
   }
  ]
 }
