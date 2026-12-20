@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:18:52.638597+05:30",
+ "updated": "2026-12-21T04:35:29.790941+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -4360,6 +4360,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+   "h": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+   "link": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-17T11:51:07+05:30",
+   "date": "2026-12-17",
+   "snip": "Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://indianexpress.com/article/explained/explained-climate/cold-day-difference-cold-wave-imd-north-india-11009475/",
    "h": "Why Punjab is experiencing ‘cold days’ and how they differ from a cold wave",
    "link": "https://indianexpress.com/article/explained/explained-climate/cold-day-difference-cold-wave-imd-north-india-11009475/",
@@ -4797,18 +4809,6 @@
    "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350639",
    "src": "PIB",
    "t": "2026-12-17T01:47:20.009545+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630",
-   "h": "औषध विभाग ने चिकित्सा उपकरण क्षेत्र के लिए पीएलआई 2.0 के संबंध में उद्योग जागरूकता सत्र का आयोजन किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630",
-   "src": "PIB",
-   "t": "2026-12-17T01:47:20.009531+05:30",
    "date": "2026-12-17",
    "snip": "",
    "cat": "Polity",
