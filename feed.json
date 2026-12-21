@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:35:29.790941+05:30",
+ "updated": "2026-12-21T07:33:34.708024+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,30 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+   "h": "Trial and error",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-21T07:06:00+05:30",
+   "date": "2026-12-21",
+   "snip": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State’s obligation to protect prisoners’ lives and dignity, reports Mayank Kumar",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+   "h": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+   "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-21T06:36:31+05:30",
+   "date": "2026-12-21",
+   "snip": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second edition of the TNQ Distinguished Lectures in Mathematics at IIT-Madras on December 22",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
    "h": "केंद्रीय स्वास्थ्य सचिव पुण्य सलिला श्रीवास्तव ने एनडीडीटीसी, एम्स नई दिल्ली का दौरा किया, देशभर में नशा मुक्ति उपचार सेवाओं को मजबूत करने की पहलों की समीक्षा की",
@@ -121,6 +145,18 @@
    "snip": "If the House does not pass the three bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January, following the November midterm elections",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
+   "h": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
+   "link": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-20T22:29:35+05:30",
+   "date": "2026-12-20",
+   "snip": "While at Mumbai conference, Amit Shah called for three Ds, Detect, Delete, Deport, at the TPUSA Phoenix conference, U.S. Secretary of War Pete Hegseth suggested a four-B prescription: Bible, Babies, Border, Bullet",
+   "cat": "Science & Tech",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -1346,6 +1382,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/a-new-form-of-radioactive-decay-may-be-hiding-in-decades-old-lab-data/article71834911.ece",
+   "h": "A new form of radioactive decay may be hiding in decades-old lab data",
+   "link": "https://www.thehindu.com/sci-tech/science/a-new-form-of-radioactive-decay-may-be-hiding-in-decades-old-lab-data/article71834911.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-19T16:58:11+05:30",
+   "date": "2026-12-19",
+   "snip": "If experiments confirm the idea, scientists will have a new way to investigate the internal structure of atomic nuclei. Understanding such nuclei is important to explaining how different chemical elements are produced in the universe",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://indianexpress.com/article/explained/explained-law/ncpcr-social-media-guidelines-children-age-restrictions-explained-11012812/",
@@ -4761,54 +4809,6 @@
    "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350599",
    "src": "PIB",
    "t": "2026-12-17T01:47:20.009606+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350535",
-   "h": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज नई दिल्ली में भारतीय बीज सहकारी समिति लिमिटेड (BBSSL) के कार्यकलापों एवं भावी कार्ययोजना की समीक्षा की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350535",
-   "src": "PIB",
-   "t": "2026-12-17T01:47:20.009588+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350623",
-   "h": "भारतीय वायु सेना ने अपनी परिचालन पहुंच का विस्तार देश की सबसे ऊंची सीमाओं तक किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350623",
-   "src": "PIB",
-   "t": "2026-12-17T01:47:20.009573+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350594",
-   "h": "नीति आयोग ने ‘समुद्री बुनियादी ढांचे के विकास में ड्रेजिंग की भूमिका और भविष्य’ शीर्षक से रिपोर्ट जारी की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350594",
-   "src": "PIB",
-   "t": "2026-12-17T01:47:20.009559+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350639",
-   "h": "प्रधानमंत्री ने श्री ए.एम. नाइक जी के निधन पर शोक व्यक्त किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350639",
-   "src": "PIB",
-   "t": "2026-12-17T01:47:20.009545+05:30",
    "date": "2026-12-17",
    "snip": "",
    "cat": "Polity",
