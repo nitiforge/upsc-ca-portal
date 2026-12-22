@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:09:05.450441+05:30",
+ "updated": "2026-12-22T06:31:13.773957+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,54 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
+   "h": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+   "link": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-22T04:10:39+05:30",
+   "date": "2026-12-22",
+   "snip": "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece",
+   "h": "Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-22T00:33:25+05:30",
+   "date": "2026-12-22",
+   "snip": "The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/selection-bias-jk-assembly-and-lieutenant-governors-nominations/article71841582.ece",
+   "h": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
+   "link": "https://www.thehindu.com/opinion/editorial/selection-bias-jk-assembly-and-lieutenant-governors-nominations/article71841582.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-12-22T00:18:31+05:30",
+   "date": "2026-12-22",
+   "snip": "Nominated members should not be allowed to subvert popular mandate",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 4
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-launches-e-services-through-arattai-mobile-app/article71842526.ece",
+   "h": "Madras High Court launches e-services through Arattai mobile app",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-launches-e-services-through-arattai-mobile-app/article71842526.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-22T00:11:19+05:30",
+   "date": "2026-12-22",
+   "snip": "Chief Justice Sushrut Arvind Dharmadhikari launches the new citizen centric service through an app developed in India",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
    "h": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
@@ -251,6 +299,18 @@
    "t": "2026-12-22T00:08:37.226067+05:30",
    "date": "2026-12-22",
    "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece",
+   "h": "Not a molehill: on what constitutes the Aravalli",
+   "link": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-12-22T00:07:10+05:30",
+   "date": "2026-12-22",
+   "snip": "What constitutes the Aravalli has implications for the environment",
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
@@ -4624,6 +4684,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
+   "h": "Supreme Court bars construction on Ganga floodplains, orders satellite surveillance to detect encroachments",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
+   "src": "The Hindu - Environment",
+   "t": "2026-12-17T21:57:09+05:30",
+   "date": "2026-12-17",
+   "snip": "The latest amendment removes the “construction free zone” wording and instead says that the banks of the Ganga and its tributaries and their floodplains shall be maintained to reduce pollution sources and pressures, and preserve their natural groundwater recharge functions through necessary measures",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 5
+  },
+  {
    "id": "https://www.thehindu.com/sci-tech/energy-and-environment/half-of-paddy-cultivated-area-in-punjab-burnt-for-stubble-clearing-report/article71827673.ece",
    "h": "Half of paddy cultivated area in Punjab burnt for stubble clearing: report",
    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/half-of-paddy-cultivated-area-in-punjab-burnt-for-stubble-clearing-report/article71827673.ece",
@@ -4737,78 +4809,6 @@
    "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351044",
    "src": "PIB",
    "t": "2026-12-17T20:22:53.980918+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128",
-   "h": "प्रधानमंत्री ने बेल्जियम के महामहिम किंग फिलिप से मुलाकात की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128",
-   "src": "PIB",
-   "t": "2026-12-17T20:22:53.980899+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
-   "h": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू तवी-श्रीनगर मार्ग पर तीसरी वंदे भारत रेलगाड़ियों को हरी झंडी दिखाकर रवाना किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
-   "src": "PIB",
-   "t": "2026-12-17T20:22:53.980880+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
-   "h": "भारतीय नौसेना विशाखापत्तनम में पनडुब्बी रोधी उथले जल के युद्धपोत अमीनी और गोताखोरी सहायता पोत डीएससी ए22 को नौसेना में शामिल करेगी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
-   "src": "PIB",
-   "t": "2026-12-17T20:22:53.980853+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104",
-   "h": "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल और 8 मीट्रिक टन गोबिंदभोग चावल के पहले निर्यात की सुविधा प्रदान की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104",
-   "src": "PIB",
-   "t": "2026-12-17T20:22:53.980832+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
-   "h": "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवाएँ पोंगल पर और आईपीडी सेवाएँ तमिल नववर्ष पर शुरू होंगी — केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
-   "src": "PIB",
-   "t": "2026-12-17T20:22:53.980808+05:30",
-   "date": "2026-12-17",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351140",
-   "h": "लगभग 50 करोड़ भारतीय गरीबी से बाहर निकले, जो कल्याण से सशक्तीकरण की दिशा में निर्णायक बदलाव को दर्शाता है: सर्बानंद सोनोवाल",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351140",
-   "src": "PIB",
-   "t": "2026-12-17T20:22:53.980784+05:30",
    "date": "2026-12-17",
    "snip": "",
    "cat": "Polity",
