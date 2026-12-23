@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:28:21.919445+05:30",
+ "updated": "2026-12-23T06:41:28.605528+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,18 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
+   "h": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
+   "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-23T03:00:26+05:30",
+   "date": "2026-12-23",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353464",
    "h": "यूरिया की राष्ट्रीय निवेश नीति-2026: सरकार ने छह ब्राउनफील्ड यूरिया निर्माण परियोजनाओं को मंजूरी दी",
@@ -1888,6 +1900,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+   "h": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+   "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-21T15:52:25+05:30",
+   "date": "2026-12-21",
+   "snip": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/international/chavalit-yongchaiyudh-former-thai-prime-minister-and-army-chief-dies-at-94/article71840377.ece",
    "h": "Chavalit Yongchaiyudh, former Thai Prime Minister and Army chief, dies at 94",
    "link": "https://www.thehindu.com/news/international/chavalit-yongchaiyudh-former-thai-prime-minister-and-army-chief-dies-at-94/article71840377.ece",
@@ -2857,6 +2881,18 @@
    "snip": "The Centre has restricted the use of stem cell therapy for autism to approved clinical trials, following a Supreme Court intervention. The move is intended to prevent clinics from offering an experimental treatment for which there is no established evidence of safety or effectiveness",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
+   "h": "What is the ‘mother of all deals’ with the European Union? | Explained",
+   "link": "https://www.thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-20T14:44:52+05:30",
+   "date": "2026-12-20",
+   "snip": "The government describes the India-EU Free Trade Agreement as the widest and deepest trade deal it has signed so far. What makes it so significant?",
+   "cat": "Economy",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -4778,42 +4814,6 @@
    "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece",
-   "h": "Canada has committed to $250 billion FDI in India over 15 years as part of trade deal: Goyal",
-   "link": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-18T20:24:41+05:30",
-   "date": "2026-12-18",
-   "snip": "Regarding the deal with the U.S., the Commerce Minister said that India has accepted the proposed 17% tariff rate, adding that any future changes would retain India’s comparative advantage over competitors",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/vb-g-ram-g-guarantees-centralisation-disempowers-gram-panchayats-says-congress/article71830001.ece",
-   "h": "Decline in rural employment in drought-hit Maharashtra a ‘damning indictment’ of VB-G RAM G: Congress",
-   "link": "https://www.thehindu.com/news/national/vb-g-ram-g-guarantees-centralisation-disempowers-gram-panchayats-says-congress/article71830001.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-18T20:22:20+05:30",
-   "date": "2026-12-18",
-   "snip": "Congress leader Jairam Ramesh said the new law that upended the UPA-era rural employment programme has disempowered gram panchayats and imposed a heavy financial burden on States",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/mysuru-reports-193-child-marriage-cases-this-year-270-last-year/article71831642.ece",
-   "h": "Mysuru reports 193 child marriage cases this year, 270 last year",
-   "link": "https://www.thehindu.com/news/national/karnataka/mysuru-reports-193-child-marriage-cases-this-year-270-last-year/article71831642.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-18T20:20:56+05:30",
-   "date": "2026-12-18",
-   "snip": "Prolonged absence of students from schools and colleges was emerging as a major concern; Child Rights Commission calls for grassroots awareness",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 3
   }
  ]
 }
