@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:11:28.717118+05:30",
+ "updated": "2026-12-24T06:22:31.274541+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -193,6 +193,18 @@
    "snip": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000 crore",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/apple-growers-foresee-a-bitter-future-under-india-us-trade-deal/article71848738.ece",
+   "h": "Apple growers foresee a bitter future under India-U.S. trade deal",
+   "link": "https://www.thehindu.com/news/national/apple-growers-foresee-a-bitter-future-under-india-us-trade-deal/article71848738.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-23T23:35:56+05:30",
+   "date": "2026-12-23",
+   "snip": "Apple growers in Himachal Pradesh, Jammu and Kashmir, and Uttarakhand have expressed concerns, saying if the agreement is implemented under the terms currently being discussed, without adequate safeguards for Indian growers, it could prove to be an economic death warrant for the sector",
+   "cat": "Economy",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -4600,6 +4612,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece",
+   "h": "Why monsoon deficit in parts of northwestern India is driving more migratory birds to Keralam this season",
+   "link": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece",
+   "src": "The Hindu - Environment",
+   "t": "2026-12-19T19:09:44+05:30",
+   "date": "2026-12-19",
+   "snip": "Influx apparently due to shifts in migration patterns triggered by food shortages and changing wetland conditions in parts of northwestern India following a severe monsoon rainfall deficit, partly attributed to El Niño",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
    "id": "https://indianexpress.com/article/explained/explained-politics/indian-politicians-expensive-clothes-shoes-watches-controversies-11012817/",
    "h": "Modi’s shoes to Rahul Gandhi’s jacket: When politicians’ attire became a talking point",
    "link": "https://indianexpress.com/article/explained/explained-politics/indian-politicians-expensive-clothes-shoes-watches-controversies-11012817/",
@@ -4785,30 +4809,6 @@
    "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766",
    "src": "PIB",
    "t": "2026-12-19T13:57:43.661424+05:30",
-   "date": "2026-12-19",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
-   "h": "राष्ट्रव्यापी ‘नशा मुक्त भारत प्रश्नोत्तरी’ में करीब 24 हजार प्रतिभागियों ने हिस्सा लिया; सामाजिक न्‍याय और अधिकारिता मंत्रालय ने नशामुक्त भारत के निर्माण के लिए अधिक जनभागीदारी की अपील की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765",
-   "src": "PIB",
-   "t": "2026-12-19T13:57:43.661399+05:30",
-   "date": "2026-12-19",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
-   "h": "डीआरआई ने मिजोरम में लगभग 67,000 किलोग्राम सब्सिडी वाला यूरिया जब्त किया; इसे म्यांमार में अनधिकृत रूप से निर्यात करने के लिए भेजे जाने की आशंका है",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768",
-   "src": "PIB",
-   "t": "2026-12-19T13:57:43.661338+05:30",
    "date": "2026-12-19",
    "snip": "",
    "cat": "Polity",
