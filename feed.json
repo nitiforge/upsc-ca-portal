@@ -1,20 +1,56 @@
 {
- "updated": "2026-12-25T01:58:44.244402+05:30",
+ "updated": "2026-12-25T06:05:58.559742+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
   "The Hindu - Business": "ok (60)",
-  "Indian Express - India": "ok (200)",
-  "Indian Express - Explained": "ok (200)",
-  "Indian Express - Editorials": "ok (200)",
+  "Indian Express - India": "failed: HTTPError",
+  "Indian Express - Explained": "failed: HTTPError",
+  "Indian Express - Editorials": "failed: HTTPError",
   "The Hindu - Science": "ok (60)",
   "The Hindu - Environment": "ok (60)",
   "PRS India": "failed: HTTPError",
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+   "h": "Between temple bells and election drums",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-25T04:50:15+05:30",
+   "date": "2026-12-25",
+   "snip": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. But beyond the temple politics, residents are grappling with civic neglect, tourism pressures, and fears over their homes and livelihoods, reports Ishita Mishra",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+   "h": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+   "link": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-25T02:52:37+05:30",
+   "date": "2026-12-25",
+   "snip": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+   "h": "Muted Christmas celebrations in West Bengal",
+   "link": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-25T02:37:34+05:30",
+   "date": "2026-12-25",
+   "snip": "NHRC full bench has set aside an order passed by their single bench which had asked schools to take consent from children’s parents for participating in Christmas celebrations",
+   "cat": "Society",
+   "gs": "GS1",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354997",
    "h": "जनजातीय समुदायों द्वारा संरक्षित औषधीय जड़ी-बूटियों और वन-आधारित उपचारों के पारंपरिक ज्ञान का वैज्ञानिक प्रलेखन",
@@ -311,6 +347,18 @@
    "t": "2026-12-24T22:43:08+05:30",
    "date": "2026-12-24",
    "snip": "Justice Girish Kathpalia questions lack of transparency and alleges that the Collegium system had facilitated the deprivation of his seniority and lawful entitlement",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/business/indian-textile-sector-rounds-off-2026-on-a-cautious-note/article71853978.ece",
+   "h": "Indian textile sector rounds off 2026 on a cautious note",
+   "link": "https://www.thehindu.com/business/indian-textile-sector-rounds-off-2026-on-a-cautious-note/article71853978.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-24T22:41:38+05:30",
+   "date": "2026-12-24",
+   "snip": "Indian textile and apparel exports in 2025-2026 were to the tune of $34 billion and the current fiscal is expected to end at almost $40 billion, Siddhartha Rajagopal, executive director of the Cotton Textiles Export Promotion Council said",
    "cat": "Polity",
    "gs": "GS2",
    "score": 2
@@ -4528,6 +4576,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+   "h": "Measure the brain, don’t judge the mind",
+   "link": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-21T15:16:14+05:30",
+   "date": "2026-12-21",
+   "snip": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/international/chavalit-yongchaiyudh-former-thai-prime-minister-and-army-chief-dies-at-94/article71840377.ece",
    "h": "Chavalit Yongchaiyudh, former Thai Prime Minister and Army chief, dies at 94",
    "link": "https://www.thehindu.com/news/international/chavalit-yongchaiyudh-former-thai-prime-minister-and-army-chief-dies-at-94/article71840377.ece",
@@ -4538,6 +4598,18 @@
    "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece",
+   "h": "Danger sign: on the law and order downslide in Punjab",
+   "link": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-12-21T15:05:03+05:30",
+   "date": "2026-12-21",
+   "snip": "The deteriorating law and order situation in Punjab is worrying",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352211",
@@ -4742,78 +4814,6 @@
    "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-book-four-for-drug-use-at-sunburn-festival/article71840160.ece",
-   "h": "Mumbai Police book four for drug use at Sunburn Festival",
-   "link": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-book-four-for-drug-use-at-sunburn-festival/article71840160.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-21T11:56:12+05:30",
-   "date": "2026-12-21",
-   "snip": "The Anti-Narcotics Cell, along with the Tardeo police, used a specially equipped forensic van to screen attendees at the Mahalaxmi Racecourse",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-   "h": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-   "link": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-21T10:18:43+05:30",
-   "date": "2026-12-21",
-   "snip": "The Vice President position is ​largely ceremonial in ‌the Philippines, but is traditionally given a Cabinet role when the official is an ally of the President",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
-   "h": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
-   "link": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-21T09:54:56+05:30",
-   "date": "2026-12-21",
-   "snip": "Commissioned army officers of captain rank and above serving on deputation with the Border Guard Bangladesh (BGB) would be able to exercise these powers, says order issued by the Ministry of Public Administration",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-gst-amendments-corporate-laws-bill-and-supplementary-grants-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-11014388/",
-   "h": "Parliament Winter Session LIVE Updates | CGST (Amendment) Bill introduced in Lok Sabha",
-   "link": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-gst-amendments-corporate-laws-bill-and-supplementary-grants-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-11014388/",
-   "src": "Indian Express - India",
-   "t": "2026-12-21T09:45:55+05:30",
-   "date": "2026-12-21",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
-   "h": "Trial and error",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-21T07:06:00+05:30",
-   "date": "2026-12-21",
-   "snip": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention his health deteriorated. His death has renewed scrutiny of custodial accountability, prolonged pre-trial detention under the UAPA and the State’s obligation to protect prisoners’ lives and dignity, reports Mayank Kumar",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/opinion/editorials/punjabs-law-and-order-blind-spot-11014188/",
-   "h": "Punjab’s law-and-order blind spot",
-   "link": "https://indianexpress.com/article/opinion/editorials/punjabs-law-and-order-blind-spot-11014188/",
-   "src": "Indian Express - Editorials",
-   "t": "2026-12-21T06:50:55+05:30",
-   "date": "2026-12-21",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
   }
  ]
 }
