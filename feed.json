@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:41:09.213358+05:30",
+ "updated": "2026-12-26T05:29:56.911758+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,18 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+   "h": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+   "link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-26T01:53:39+05:30",
+   "date": "2026-12-26",
+   "snip": "Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed.",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355395",
    "h": "नया अध्ययन ‘गुजरात से भारत तक: डिजिटल शासन और दुनिया के लिए सबक’ सार्वजनिक सेवाओं की आपूर्ति में बदलाव और डिजिटल सुधारों के जरिए वित्तीय समावेशन के विस्तार को रेखांकित करता है",
@@ -38,6 +50,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+   "h": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-26T01:21:22+05:30",
+   "date": "2026-12-26",
+   "snip": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
   },
   {
    "id": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
@@ -4790,30 +4814,6 @@
    "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/keralam-waqf-board-demands-judicial-probe-into-financial-transactions/article71841890.ece",
-   "h": "Keralam Waqf Board demands judicial probe into financial transactions",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-waqf-board-demands-judicial-probe-into-financial-transactions/article71841890.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T10:23:11+05:30",
-   "date": "2026-12-22",
-   "snip": "Waqf board has alleged that the decision of former chairperson T.K. Hamsa and ex-CEO V.S. Sakeer Hussain to withdraw ₹25.71 crore from SBI Mutual Fund and redeposit in Federal Bank has caused a loss of ₹7.43 crore to the board. It has sought a judicial probe into the issue",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-law/bombay-high-court-homeopaths-allopathy-maharashtra-law-explained-11015897/",
-   "h": "Why Bombay HC struck down Maharashtra law allowing homeopaths to practise allopathy",
-   "link": "https://indianexpress.com/article/explained/explained-law/bombay-high-court-homeopaths-allopathy-maharashtra-law-explained-11015897/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-22T10:12:19+05:30",
-   "date": "2026-12-22",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
   }
  ]
 }
