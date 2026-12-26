@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:29:56.911758+05:30",
+ "updated": "2026-12-26T11:08:45.157912+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,54 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431",
+   "h": "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431",
+   "src": "PIB",
+   "t": "2026-12-26T11:08:18.207943+05:30",
+   "date": "2026-12-26",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/aft-denies-bail-to-iaf-officer-accused-of-feigning-headache-disobeying-orders-during-operation-sindoor/article71858390.ece",
+   "h": "AFT denies bail to IAF officer accused of feigning headache, disobeying orders during Operation Sindoor",
+   "link": "https://www.thehindu.com/news/national/aft-denies-bail-to-iaf-officer-accused-of-feigning-headache-disobeying-orders-during-operation-sindoor/article71858390.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-26T10:45:34+05:30",
+   "date": "2026-12-26",
+   "snip": "Squadron Leader Saharsh Sandesh, who was commissioned as a fighter pilot but was posted as an Operations Officer with No. 2411 Squadron, has been in close arrest since September 8, 2026",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+   "h": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
+   "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-26T08:52:35+05:30",
+   "date": "2026-12-26",
+   "snip": "A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+   "h": "Finland reports new suspected Russian plane violation after protest over downed missile",
+   "link": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-26T08:03:22+05:30",
+   "date": "2026-12-26",
+   "snip": "The Defence Ministry said the plane was monitored over the Gulf of Finland near the southern city of Porvoo",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
   {
    "id": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
    "h": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
@@ -625,6 +673,18 @@
    "snip": "The 1991 law had been enacted by P.V. Narasimha Rao government at the height of the Ram Janmabhoomi Babri Masjid dispute, which itself was litigated in court, but other disputes, through this Act, had been kept out of it till now",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+   "h": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/el-nino-2026-how-a-warming-pacific-triggered-climate-disruptions-across-the-world/article71841699.ece",
+   "src": "The Hindu - Environment",
+   "t": "2026-12-25T15:55:26+05:30",
+   "date": "2026-12-25",
+   "snip": "While the the term El Niño loosely translates to ‘little boy or the Christ child’ in Spanish, the weather phenomenon is anything but, and is responsible for some of the world’s harshest weather events",
+   "cat": "Environment",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -4753,66 +4813,6 @@
    "snip": "An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says",
    "cat": "Polity",
    "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-anticipatory-bail-to-ev-velu-but-not-his-son-in-lakebed-sand-excavation-case/article71843828.ece",
-   "h": "Madras High Court grants anticipatory bail to E.V. Velu but not his son in lakebed sand excavation case",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-anticipatory-bail-to-ev-velu-but-not-his-son-in-lakebed-sand-excavation-case/article71843828.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T11:56:37+05:30",
-   "date": "2026-12-22",
-   "snip": "Justice V. Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V. Kumaran",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/district-collector-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla/article71820990.ece",
-   "h": "Woman IAS officer sexual harassment case: Madras High Court grants bail to TVK MLA",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/district-collector-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla/article71820990.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T10:59:05+05:30",
-   "date": "2026-12-22",
-   "snip": "Justice V. Lakshminarayanan directs the accused to stay in Tiruppur town for a period of eight weeks",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece",
-   "h": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
-   "link": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece",
-   "src": "The Hindu - Science",
-   "t": "2026-12-22T10:44:28+05:30",
-   "date": "2026-12-22",
-   "snip": "Scientists generally review papers alongside their own research and other professional duties, and usually without pay. Reviewing even minor shortcomings can consume much of that time; by taking over some routine checks, AI can help human reviewers devote more time to assessing the scientific merit and clinical relevance of research",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/kerala-hc-dismisses-plea-to-disqualify-mla-mani-c-kappan-amid-cheque-bounce-case-convictions/article71842528.ece",
-   "h": "Kerala HC dismisses plea to disqualify MLA Mani C. Kappan amid cheque-bounce case convictions",
-   "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-dismisses-plea-to-disqualify-mla-mani-c-kappan-amid-cheque-bounce-case-convictions/article71842528.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T10:44:15+05:30",
-   "date": "2026-12-22",
-   "snip": "Businessman Dinesh Menon had approached the High Court, alleging that a court direction to the Speaker in this regard had not been complied with",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/bjp-gets-ready-to-rope-in-gen-z-create-space-for-more-women-leaders/article71841289.ece",
-   "h": "BJP gets ready to rope in Gen Z, create space for more women leaders",
-   "link": "https://www.thehindu.com/news/national/bjp-gets-ready-to-rope-in-gen-z-create-space-for-more-women-leaders/article71841289.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T10:37:49+05:30",
-   "date": "2026-12-22",
-   "snip": "At the recently concluded national meeting, Modi suggested setting up a students’ wing for the party, while Nabin asked partymen to learn from the experiences of women leaders at the local level",
-   "cat": "Science & Tech",
-   "gs": "GS3",
    "score": 2
   }
  ]
