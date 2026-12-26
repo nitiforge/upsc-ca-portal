@@ -1,20 +1,44 @@
 {
- "updated": "2026-12-26T23:01:05.106023+05:30",
+ "updated": "2026-12-27T02:35:34.734178+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
   "The Hindu - Business": "ok (60)",
-  "Indian Express - India": "ok (200)",
-  "Indian Express - Explained": "ok (200)",
-  "Indian Express - Editorials": "ok (200)",
+  "Indian Express - India": "failed: HTTPError",
+  "Indian Express - Explained": "failed: HTTPError",
+  "Indian Express - Editorials": "failed: HTTPError",
   "The Hindu - Science": "ok (60)",
   "The Hindu - Environment": "ok (60)",
   "PRS India": "failed: HTTPError",
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+   "h": "World in 2026: A year of fire, fury, fall and freeze",
+   "link": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-26T23:21:17+05:30",
+   "date": "2026-12-26",
+   "snip": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+   "h": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+   "link": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-26T23:12:18+05:30",
+   "date": "2026-12-26",
+   "snip": "Ambuja Cements said it has received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab, raising a tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434",
    "h": "प्रधानमंत्री ने वीर बाल दिवस पर वीर साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की",
@@ -249,6 +273,18 @@
    "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583",
    "src": "PIB",
    "t": "2026-12-26T23:00:37.489508+05:30",
+   "date": "2026-12-26",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
+   "h": "Will Stalin hold aloft Constitution copy like Rahul, asks Thirumavalavan",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thirumavalavan/article71860104.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-26T22:57:13+05:30",
    "date": "2026-12-26",
    "snip": "",
    "cat": "Polity",
@@ -4778,42 +4814,6 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece",
-   "h": "Madras High Court strikes down BC reservation for Christian converts",
-   "link": "https://www.thehindu.com/news/cities/Madurai/madras-high-court-strikes-down-bc-reservation-for-christian-converts/article71846230.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T23:03:26+05:30",
-   "date": "2026-12-22",
-   "snip": "A Division Bench of Justices G.R. Swaminathan and M.D. Sumathi struck down as unconstitutional a 2016 Tamil Nadu provision granting them the benefit of reservation in State government services",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/Industry/indias-rbi-consults-banks-on-rebuilding-forex-reserves-without-hurting-rupee-sources-say/article71846555.ece",
-   "h": "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
-   "link": "https://www.thehindu.com/business/Industry/indias-rbi-consults-banks-on-rebuilding-forex-reserves-without-hurting-rupee-sources-say/article71846555.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-22T23:02:31+05:30",
-   "date": "2026-12-22",
-   "snip": "",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
-   "h": "Government agrees to debate on tribal protests in Parliament",
-   "link": "https://www.thehindu.com/news/national/government-ready-for-full-day-discussion-on-tribal-issues-date-to-be-decided-rijiju/article71844495.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T22:56:29+05:30",
-   "date": "2026-12-22",
-   "snip": "Lok Sabha likely to take up the issue on December 28, Rajya Sabha on December 29; Opposition’s demands for discussions on SIR and Asansol coal mine tragedy not accepted",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
   }
  ]
 }
