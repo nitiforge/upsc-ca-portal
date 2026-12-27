@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:35:34.734178+05:30",
+ "updated": "2026-12-27T06:18:12.885155+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,30 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+   "h": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+   "link": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-27T00:24:13+05:30",
+   "date": "2026-12-27",
+   "snip": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+   "h": "Easy loans, endless debt",
+   "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-26T23:21:50+05:30",
+   "date": "2026-12-26",
+   "snip": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability, raising questions about the cost of microfinance-led financial inclusion, reports Satyasundar Barik",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
   {
    "id": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
    "h": "World in 2026: A year of fire, fury, fall and freeze",
@@ -325,6 +349,18 @@
    "snip": "The Bill proposes to introduce the term ‘notified railway’, which will empower the government to designate a particular railway, or a part thereof, as a notified railway and exempt it from any of the provisions of the existing Railways Act",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece",
+   "h": "Shrinking scope: why hiring has slowed down on Tamil Nadu campuses",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-26T22:36:46+05:30",
+   "date": "2026-12-26",
+   "snip": "The campus hiring is under way across colleges and universities, but the number tells a story different from the hiring boom Tamil Nadu witnessed in the last two decades. Mass recruitment has more or less vanished as companies prefer students with strong critical thinking, problem-solving skills, AI and other certifications, along with industry-ready skills",
+   "cat": "Environment",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -4778,42 +4814,6 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/fm-sitharaman-takes-on-opposition-on-budget-planning-rupee-inflation-and-measures-for-poll-bound-states/article71846402.ece",
-   "h": "FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States",
-   "link": "https://www.thehindu.com/news/national/fm-sitharaman-takes-on-opposition-on-budget-planning-rupee-inflation-and-measures-for-poll-bound-states/article71846402.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T23:10:58+05:30",
-   "date": "2026-12-22",
-   "snip": "The government has placed before the Lok Sabha its first Supplementary Demand for Grants for 2026-27, involving an additional cash outgo of ₹1.1 lakh crore",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/keralam-headmasters-union-seeks-daily-wage-posts-to-replace-census-duty-absences/article71845765.ece",
-   "h": "Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-headmasters-union-seeks-daily-wage-posts-to-replace-census-duty-absences/article71845765.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T23:07:41+05:30",
-   "date": "2026-12-22",
-   "snip": "",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/farmers-outfits-to-consult-opposition-parties-on-joint-protests-against-ftas/article71846238.ece",
-   "h": "Farmers’ outfits to consult Opposition parties on joint protests against FTAs",
-   "link": "https://www.thehindu.com/news/national/farmers-outfits-to-consult-opposition-parties-on-joint-protests-against-ftas/article71846238.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-22T23:04:20+05:30",
-   "date": "2026-12-22",
-   "snip": "Terming the FTAs and India-United States Interim Bilateral Trade Agreement anti-national, SKM leaders say the Union government must not sign them without discussions in Parliament and State Assemblies",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
   }
  ]
 }
