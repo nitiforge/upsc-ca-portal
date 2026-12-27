@@ -1,20 +1,80 @@
 {
- "updated": "2026-12-28T00:26:34.912077+05:30",
+ "updated": "2026-12-28T04:18:05.989807+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
   "The Hindu - Business": "ok (60)",
-  "Indian Express - India": "failed: HTTPError",
-  "Indian Express - Explained": "failed: HTTPError",
-  "Indian Express - Editorials": "failed: HTTPError",
+  "Indian Express - India": "ok (200)",
+  "Indian Express - Explained": "ok (200)",
+  "Indian Express - Editorials": "ok (200)",
   "The Hindu - Science": "ok (60)",
   "The Hindu - Environment": "ok (60)",
   "PRS India": "failed: HTTPError",
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
+   "h": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "link": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T03:20:57+05:30",
+   "date": "2026-12-28",
+   "snip": "⁠Saudi-led coalition fighting the ‌Iran-aligned Houthis in Yemen has previously said it takes all necessary measures ‌to avoid civilian ​casualties",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+   "h": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-28T02:39:29+05:30",
+   "date": "2026-12-28",
+   "snip": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
+   "h": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+   "link": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T00:52:47+05:30",
+   "date": "2026-12-28",
+   "snip": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "h": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-28T00:48:23+05:30",
+   "date": "2026-12-28",
+   "snip": "The incident had no ​impact ‌on the bank’s operations ‌or business ​continuity",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece",
+   "h": "False flag: On the restrictions on OCI cardholders",
+   "link": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-12-28T00:29:40+05:30",
+   "date": "2026-12-28",
+   "snip": "Restrictions on OCI cardholders are meant to stifle criticism of the government",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 4
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355738",
    "h": "भारत में लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि माननीय प्रधानमंत्री श्री नरेन्द्र मोदी के दूरदर्शी नेतृत्व का परिणाम है– श्री राजीव रंजन सिंह, केन्द्रीय मत्स्य पालन, पशुपालन और डेयरी मंत्री",
@@ -52,6 +112,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece",
+   "h": "Hazardous dive: On safety regulations in mines in India",
+   "link": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-12-28T00:21:59+05:30",
+   "date": "2026-12-28",
+   "snip": "India must strictly enforce safety regulations in mines",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
    "h": "Election Commission has become a loudspeaker for the ruling BJP: Akhilesh Yadav",
    "link": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
@@ -73,6 +145,18 @@
    "snip": "",
    "cat": "History & Culture",
    "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
+   "h": "Delimitation exercise is against the Constitution, will phase out regional parties: VCK president",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/delimitation-exercise-is-against-the-constitution-will-phase-out-regional-parties-vck-president/article71861879.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-27T23:00:40+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
    "score": 2
   },
   {
@@ -194,6 +278,18 @@
    "cat": "Science & Tech",
    "gs": "GS3",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-return-bangladesh-death-sentence-extradition-11023054/",
+   "h": "Homecoming or extradition? The questions over Sheikh Hasina’s return to Bangladesh",
+   "link": "https://indianexpress.com/article/explained/explained-global/sheikh-hasina-return-bangladesh-death-sentence-extradition-11023054/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-27T19:49:59+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
   },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355666",
@@ -424,6 +520,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-global/why-pakistan-banned-al-jazeera-reko-diq-rules-11022973/",
+   "h": "Why Pakistan banned Al Jazeera: The trouble began well before Reko Diq attack",
+   "link": "https://indianexpress.com/article/explained/explained-global/why-pakistan-banned-al-jazeera-reko-diq-rules-11022973/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-27T18:21:10+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
    "h": "India’s economy grows at nearly 8%, country free from Naxalism, says PM Modi in 'Mann Ki Baat'",
    "link": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
@@ -460,6 +568,18 @@
    "score": 2
   },
   {
+   "id": "https://indianexpress.com/article/explained/explained-economics/india-stock-markets-2027-performance-5-factors-11022792/",
+   "h": "The Indian stock market’s 2027 performance will depend on these 5 factors",
+   "link": "https://indianexpress.com/article/explained/explained-economics/india-stock-markets-2027-performance-5-factors-11022792/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-27T15:00:53+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/international/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861460.ece",
    "h": "Pakistan acted as backchannel between U.S., Taliban in case of missing Afghan-American: report",
    "link": "https://www.thehindu.com/news/international/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861460.ece",
@@ -468,6 +588,18 @@
    "date": "2026-12-27",
    "snip": "Islamabad relayed written messages between Washington and the Taliban and facilitated a visit by a U.S. delegation to Afghanistan to collect DNA samples from Habibi's remains, says diplomatic sources",
    "cat": "International Relations",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-global/us-warship-cuba-trump-warning-tensions-11022692/",
+   "h": "US warship near Cuba, Trump’s warnings: Why tensions between the countries are rising",
+   "link": "https://indianexpress.com/article/explained/explained-global/us-warship-cuba-trump-warning-tensions-11022692/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-27T13:34:59+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Polity",
    "gs": "GS2",
    "score": 3
   },
@@ -650,6 +782,30 @@
    "cat": "Geography",
    "gs": "GS1",
    "score": 2
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
+   "h": "Boom in 2025, bust in 2026: What will happen to gold and silver prices in 2027?",
+   "link": "https://indianexpress.com/article/explained/explained-economics/gold-silver-price-outlook-2027-recovery-after-2026-fall-11022135/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-27T06:05:58+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/",
+   "h": "Intelligence, now at a premium: Why AI companies are reserving their best models for select customers",
+   "link": "https://indianexpress.com/article/explained/explained-ai/openai-anthropic-frontier-ai-models-selective-access-pricing-11022109/",
+   "src": "Indian Express - Explained",
+   "t": "2026-12-27T05:55:53+05:30",
+   "date": "2026-12-27",
+   "snip": "",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 4
   },
   {
    "id": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-ensuring-relevance-in-the-era-of-reels/article71859006.ece",
@@ -4658,162 +4814,6 @@
    "cat": "Society",
    "gs": "GS1",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/todays-paper/tp-national/congress-general-secretary-organisation-jairam-ramesh-said-that-the-move-could-reopen-loopholes-that-allowed-opaque-offshore-ownership-structures/article71848580.ece",
-   "h": "Congress calls SEBI’s decision to scrap FPI disclosure norms a ‘huge step backwards’",
-   "link": "https://www.thehindu.com/todays-paper/tp-national/congress-general-secretary-organisation-jairam-ramesh-said-that-the-move-could-reopen-loopholes-that-allowed-opaque-offshore-ownership-structures/article71848580.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T19:31:32+05:30",
-   "date": "2026-12-23",
-   "snip": "Congress General Secretary (organisatioJairam Ramesh said that the move could reopen loopholes that allowed opaque offshore ownership structures",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece",
-   "h": "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
-   "link": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T19:29:28+05:30",
-   "date": "2026-12-23",
-   "snip": "Platform records ₹196.69 crore in cumulative driver earnings across the country; Union Minister for Cooperation Amit Shah said that the expansion of Bharat Taxi into Karnataka would depend on operational feasibility, statutory approvals, infrastructure readiness and the onboarding of members.",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/business/Industry/tech-leaders-2027-priority-funding-ai-with-measurable-returns-and-controls/article71848622.ece",
-   "h": "‘Tech leaders’ 2027 priority: Funding AI with measurable returns and controls’",
-   "link": "https://www.thehindu.com/business/Industry/tech-leaders-2027-priority-funding-ai-with-measurable-returns-and-controls/article71848622.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-23T19:26:01+05:30",
-   "date": "2026-12-23",
-   "snip": "Enterprises will benefit from space services such as Earth observation intelligence, space-based communication and last-mile connectivity, integrated to suit the unique needs of each industry.",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-   "h": "Stalin accuses TVK govt. of ‘forfeiting’ Christians’ reservation rights; DMK to appeal against Madras HC verdict",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T19:25:47+05:30",
-   "date": "2026-12-23",
-   "snip": "“It was deeply distressing that the court had declared illegal, after so many years, the reports submitted by the Backward Classes Commissions constituted by the State, particularly those of the Ambasankar Commission and the K.M. Natarajan Commission,” he said",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/protesting-for-education-economy-and-elections-the-agitations-that-shaped-2026/article71830982.ece",
-   "h": "Protesting for education, economy, and elections: The agitations that shaped 2026",
-   "link": "https://www.thehindu.com/news/protesting-for-education-economy-and-elections-the-agitations-that-shaped-2026/article71830982.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-23T18:35:31+05:30",
-   "date": "2026-12-23",
-   "snip": "The protests of 2026 built upon the foundation laid down by civic movements in 2025",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-global/netanyahu-anti-eisenkot-protests-3-factors-strategy-11018394/",
-   "h": "Netanyahu eggs on anti-Eisenkot protests: 3 factors that explain his strategy",
-   "link": "https://indianexpress.com/article/explained/explained-global/netanyahu-anti-eisenkot-protests-3-factors-strategy-11018394/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-23T18:21:54+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-economics/sebi-scraps-additional-disclosure-framework-fpi-rules-explained-11018248/",
-   "h": "SEBI scraps post-Hindenburg rules for foreign investors. Will this help India attract more capital?",
-   "link": "https://indianexpress.com/article/explained/explained-economics/sebi-scraps-additional-disclosure-framework-fpi-rules-explained-11018248/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-23T17:43:45+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 5
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece",
-   "h": "Gauhati High Court seeks Assam’s response on wildlife justice, pangolin conservation",
-   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece",
-   "src": "The Hindu - Environment",
-   "t": "2026-12-23T17:22:38+05:30",
-   "date": "2026-12-23",
-   "snip": "The direction was based on a petition by Rizaul Haque, an advocate working to strengthen the legal capacity of frontline forest personnel in handling wildlife crime cases across the State",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-law/karnataka-state-flag-history-legal-status-new-bill-explained-11017887/",
-   "h": "Why does Karnataka want its own state flag, and can it get one?",
-   "link": "https://indianexpress.com/article/explained/explained-law/karnataka-state-flag-history-legal-status-new-bill-explained-11017887/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-23T17:11:30+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
-   "h": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
-   "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-23T16:20:59+05:30",
-   "date": "2026-12-23",
-   "snip": "The strikes ⁠come a day after Pakistan’s military said it had evidence of Afghanistan’s involvement in the December 4 ‌attack on the Reko Diq copper-gold mine that killed eight",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-ai/how-ai-powered-hacking-tools-like-artex-threaten-banks-and-financial-institutions-11017927/",
-   "h": "How AI-powered hacking tools like ARTEX threaten banks and financial institutions",
-   "link": "https://indianexpress.com/article/explained/explained-ai/how-ai-powered-hacking-tools-like-artex-threaten-banks-and-financial-institutions-11017927/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-23T14:54:56+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 4
-  },
-  {
-   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/why-gudalur-tiger-gfd-22-ended-up-in-a-cage-in-vandalur/article71842739.ece",
-   "h": "Why Gudalur tiger GFD-22 ended up in a cage in Vandalur",
-   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/why-gudalur-tiger-gfd-22-ended-up-in-a-cage-in-vandalur/article71842739.ece",
-   "src": "The Hindu - Environment",
-   "t": "2026-12-23T14:53:21+05:30",
-   "date": "2026-12-23",
-   "snip": "GFD-22 has been caught. We visit Gudalur, its former home, to explore the complex landscape where forests, plantations, and human settlements intersect, to understand why the tiger ended up in a cage far from the forests it once roamed",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
-   "h": "All in a name: on the CBFC and the film Makkal Kavalan",
-   "link": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-23T14:48:05+05:30",
-   "date": "2026-12-23",
-   "snip": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
   }
  ]
 }
