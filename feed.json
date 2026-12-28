@@ -1,20 +1,68 @@
 {
- "updated": "2026-12-28T04:18:05.989807+05:30",
+ "updated": "2026-12-28T08:11:04.388783+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
   "The Hindu - Editorial": "ok (60)",
   "The Hindu - International": "ok (60)",
   "The Hindu - Business": "ok (60)",
-  "Indian Express - India": "ok (200)",
-  "Indian Express - Explained": "ok (200)",
-  "Indian Express - Editorials": "ok (200)",
+  "Indian Express - India": "failed: HTTPError",
+  "Indian Express - Explained": "failed: HTTPError",
+  "Indian Express - Editorials": "failed: HTTPError",
   "The Hindu - Science": "ok (60)",
   "The Hindu - Environment": "ok (60)",
   "PRS India": "failed: HTTPError",
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
+   "h": "Japanese Education Minister resigns over fundraising scandal",
+   "link": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T07:55:51+05:30",
+   "date": "2026-12-28",
+   "snip": "Grilled in parliament by opposition lawmakers since the issue surfaced in October, Seki had apologised over the incidents",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
+   "h": "Radomir Saicic, from chemistry professor to Serbia's President",
+   "link": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T07:38:37+05:30",
+   "date": "2026-12-28",
+   "snip": "His victory came three months after nationalist leader Aleksandar Vucic, who dominated Serbian politics for 14 years, cut short his second presidential term to run for prime minister, only to suffer a crushing electoral defeat",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/antonio-guterres-leaves-behind-weaker-more-divided-un-after-decade-at-helm/article71863805.ece",
+   "h": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+   "link": "https://www.thehindu.com/news/international/antonio-guterres-leaves-behind-weaker-more-divided-un-after-decade-at-helm/article71863805.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T07:37:23+05:30",
+   "date": "2026-12-28",
+   "snip": "Since January 2017, the Portuguese former Prime Minister has had to contend with the upheaval of wars, pandemics and climate catastrophes",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+   "h": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+   "link": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T06:58:32+05:30",
+   "date": "2026-12-28",
+   "snip": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 4
+  },
   {
    "id": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
    "h": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
@@ -122,6 +170,30 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+   "h": "Poonoor river in Kozhikode set for new lease of life",
+   "link": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-28T00:21:55+05:30",
+   "date": "2026-12-28",
+   "snip": "A total of 5,479 volunteers clear around 24,000 kg of waste from the river as part of a district-wide conservation initiative launched under the slogan ‘Let the Poonoor river smile’. The project covers 69 wards across 11 local bodies",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
+   "h": "Hockey’s home turf in Haryana turns into a drug battleground",
+   "link": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-28T00:17:54+05:30",
+   "date": "2026-12-28",
+   "snip": "Sant Nagar, a Haryana village celebrated for producing international hockey players, is grappling with a deepening drug crisis that is devastating families, particularly those from Scheduled Caste and economically disadvantaged communities. As bereaved women and local activists allege that drug networks are preying on vulnerable young people and demand action, the police maintain that sustained enforcement efforts are under way to curb the menace, reports Ashok Kumar",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
   },
   {
    "id": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
@@ -601,6 +673,30 @@
    "snip": "",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+   "h": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+   "link": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-27T12:58:24+05:30",
+   "date": "2026-12-27",
+   "snip": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The long communication delays further complicate the task of keeping spacecraft instruments and systems running",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece",
+   "h": "Jammu teeth fossils point to a pocket-sized relative of hippos",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-27T12:43:30+05:30",
+   "date": "2026-12-27",
+   "snip": "Researchers have named the species Lilliputia gujjarorum, after the island of Lilliput in Jonathan Swift’s Gulliver’s Travels and the Gujjar people of Rajouri district",
+   "cat": "Science & Tech",
+   "gs": "GS3",
    "score": 3
   },
   {
@@ -3784,6 +3880,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/why-gudalur-tiger-gfd-22-ended-up-in-a-cage-in-vandalur/article71842739.ece",
+   "h": "Why Gudalur tiger GFD-22 ended up in a cage in Vandalur",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/why-gudalur-tiger-gfd-22-ended-up-in-a-cage-in-vandalur/article71842739.ece",
+   "src": "The Hindu - Environment",
+   "t": "2026-12-24T13:31:34+05:30",
+   "date": "2026-12-24",
+   "snip": "GFD-22 has been caught. We visit Gudalur, its former home, to explore the complex landscape where forests, plantations, and human settlements intersect, to understand why the tiger ended up in a cage far from the forests it once roamed",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
    "h": "FM introduces banking reforms bill to hike FDI in PSU banks in Lok Sabha; referred to Standing Committee",
    "link": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
@@ -4706,114 +4814,6 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
-   "h": "व्यापक कल्याणकारी योजनाओं के माध्यम से अनुसूचित जातियों और अन्य पिछड़े वर्गों के शैक्षिक एवं आर्थिक सशक्तिकरण को मजबूती",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354208",
-   "src": "PIB",
-   "t": "2026-12-23T20:33:02.842425+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
-   "h": "वाइस एडमिरल अनिल जग्गी ने पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में पदभार संभाला",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354196",
-   "src": "PIB",
-   "t": "2026-12-23T20:33:02.841708+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/india/govt-will-refer-banking-reforms-bill-to-standing-committee-rijiju-11018555/",
-   "h": "‘Not dodging anything’: Centre refers banking reforms Bill to Standing Committee",
-   "link": "https://indianexpress.com/article/india/govt-will-refer-banking-reforms-bill-to-standing-committee-rijiju-11018555/",
-   "src": "Indian Express - India",
-   "t": "2026-12-23T20:12:47+05:30",
-   "date": "2026-12-23",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/arya-vysya-mahasabha-to-host-three-day-global-summit-in-bengaluru/article71849420.ece",
-   "h": "Arya Vysya Mahasabha to host three-day global summit in Bengaluru",
-   "link": "https://www.thehindu.com/news/national/karnataka/arya-vysya-mahasabha-to-host-three-day-global-summit-in-bengaluru/article71849420.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T20:10:10+05:30",
-   "date": "2026-12-23",
-   "snip": "According to the organisers, the Global Accelerator Vision Summit 2026 summit is aimed at fostering entrepreneurship, innovation, leadership and youth empowerment",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/kerala/parambikulam-in-keralam-adds-four-species-to-its-biodiversity-records/article71849196.ece",
-   "h": "Parambikulam in Keralam adds four species to its biodiversity records",
-   "link": "https://www.thehindu.com/news/national/kerala/parambikulam-in-keralam-adds-four-species-to-its-biodiversity-records/article71849196.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T20:06:56+05:30",
-   "date": "2026-12-23",
-   "snip": "New finds comprise three birds and a damselfly. A total of 197 bird species and 63 odonate species recorded during the three-day survey",
-   "cat": "Environment",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-   "h": "A year when Andhra Pradesh battled both drought and flooding in the same agricultural hydrological year",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T20:01:02+05:30",
-   "date": "2026-12-23",
-   "snip": "In 2026, the State witnessed one of the driest spells in the recent El Nino years, due to unequal distribution of rainfall, resulting in abundance for some regions and prolonged dry spells for others",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/andhra-pradesh/sathya-sai-devotees-from-nz-donate-cardiac-ambulance-to-puttaparthi-hospital/article71849171.ece",
-   "h": "Sathya Sai devotees from NZ donate cardiac ambulance to Puttaparthi hospital",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sathya-sai-devotees-from-nz-donate-cardiac-ambulance-to-puttaparthi-hospital/article71849171.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T19:58:24+05:30",
-   "date": "2026-12-23",
-   "snip": "The devotees belong to Zone 3 of the Sri Sathya Sai Global Council and had earlier undertaken a rural school upliftment programme under the Sri Sathya Sai Centenary Legacy Project",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-allows-irish-lessor-to-inspect-aircraft-engines-parts-held-by-spicejet/article71848951.ece",
-   "h": "Delhi High Court allows Irish lessor to inspect aircraft engines, parts held by SpiceJet",
-   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-allows-irish-lessor-to-inspect-aircraft-engines-parts-held-by-spicejet/article71848951.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-23T19:52:17+05:30",
-   "date": "2026-12-23",
-   "snip": "Sky High Leasing alleges that, despite termination of lease agreements, SpiceJet continues to withhold three leased aircraft engines, other parts and technical records despite repeated demands for their return",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/protest-against-proposed-closure-of-104-government-schools-in-mysuru/article71849463.ece",
-   "h": "Protest against proposed closure of 104 government schools in Mysuru",
-   "link": "https://www.thehindu.com/news/national/karnataka/protest-against-proposed-closure-of-104-government-schools-in-mysuru/article71849463.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-23T19:52:00+05:30",
-   "date": "2026-12-23",
-   "snip": "AIDSO, education protection committee oppose KPS Magnet scheme",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 2
   }
  ]
 }
