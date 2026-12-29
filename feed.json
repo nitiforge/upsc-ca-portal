@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:29:34.727721+05:30",
+ "updated": "2026-12-29T09:05:39.132810+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,66 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
+   "h": "प्रधानमंत्री श्री नरेन्द्र मोदी की अध्यक्षता में प्रधानमंत्री की आर्थिक सलाहकार परिषद (ईएसी-पीएम) की बैठक",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356301",
+   "src": "PIB",
+   "t": "2026-12-29T09:05:11.171889+05:30",
+   "date": "2026-12-29",
+   "snip": "",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
+   "h": "A common insecticide makes a pest eat even more pepper, tomatoes",
+   "link": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-29T07:17:34+05:30",
+   "date": "2026-12-29",
+   "snip": "The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source",
+   "cat": "Society",
+   "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+   "h": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+   "link": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-29T06:11:04+05:30",
+   "date": "2026-12-29",
+   "snip": "Banks were also asked to implement guidelines issued through various advisories of the government and the Reserve Bank of India (RBI) to safeguard banking services from cyber attacks, the Finance Ministry said in a statement",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
+   "h": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+   "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-29T03:32:55+05:30",
+   "date": "2026-12-29",
+   "snip": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”",
+   "cat": "Geography",
+   "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
+   "h": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
+   "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-29T02:48:22+05:30",
+   "date": "2026-12-29",
+   "snip": "The court has highlighted that there is no document on record to substantiate the allegations over the manner of Rubel’s arrest and then being killed in a police firing. In such circumstances, a report is imperative, said the division bench of the court",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356036",
    "h": "संसद प्रश्न : स्कूली शिक्षा की गुणवत्ता और शैक्षणिक मानकों को मजबूत करना",
@@ -256,6 +316,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
+   "h": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
+   "link": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-29T02:08:09+05:30",
+   "date": "2026-12-29",
+   "snip": "The Justice B.P. Katakey Commission rejects the State government’s claim that such activities have stopped",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
    "h": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
    "link": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
@@ -265,6 +337,18 @@
    "snip": "The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday",
    "cat": "Economy",
    "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
+   "h": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
+   "link": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-29T01:41:07+05:30",
+   "date": "2026-12-29",
+   "snip": "Mr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12:30 pm, a Cabinet Secretariat Department’s notification said.",
+   "cat": "Polity",
+   "gs": "GS2",
    "score": 3
   },
   {
@@ -301,6 +385,18 @@
    "snip": "The gathering marked a significant milestone in India's parliamentary journey, as Parliament recently paved the way for the implementation of the Nari Shakti Vandan Adhiniyam, the Finance Minister's office said",
    "cat": "Polity",
    "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+   "h": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+   "link": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+   "src": "The Hindu - International",
+   "t": "2026-12-28T23:56:46+05:30",
+   "date": "2026-12-28",
+   "snip": "Finnish fighter jets shot down the missile over a forested area in an incident that deepened European fears about Moscow’s ambitions on the continent",
+   "cat": "Environment",
+   "gs": "GS3",
    "score": 2
   },
   {
@@ -364,6 +460,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+   "h": "A rooftop sunbath opens a window into the secret life of light",
+   "link": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-28T22:54:50+05:30",
+   "date": "2026-12-28",
+   "snip": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality; now, scientists are playing with the quantum properties of photons in one of the frontiers of modern-day physics",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/news/national/telangana/ncw-seeks-wider-probe-into-oocyte-racket-in-telangana/article71866362.ece",
    "h": "NCW seeks wider probe into oocyte racket in Telangana",
    "link": "https://www.thehindu.com/news/national/telangana/ncw-seeks-wider-probe-into-oocyte-racket-in-telangana/article71866362.ece",
@@ -373,6 +481,18 @@
    "snip": "Fact-finding committee questions police and health officials; calls for action against hospitals, fertility centres and intermediaries involved",
    "cat": "Society",
    "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/karnataka/karnataka-forest-minister-flags-defamatory-social-media-posts-seeks-police-action/article71866221.ece",
+   "h": "Karnataka Forest Minister flags defamatory social media posts, seeks police action",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-forest-minister-flags-defamatory-social-media-posts-seeks-police-action/article71866221.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-28T22:39:38+05:30",
+   "date": "2026-12-28",
+   "snip": "Ramalinga Reddy questioned whether there should be no control over content making unsubstantiated allegations against public representatives, including Prime Minister Narendra Modi, Congress president Mallikarjun Kharge and Chief Minister D.K. Shivakumar.",
+   "cat": "International Relations",
+   "gs": "GS2",
    "score": 2
   },
   {
@@ -458,6 +578,54 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
+   "h": "Listen to music and read books to improve mental health",
+   "link": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-28T20:36:01+05:30",
+   "date": "2026-12-28",
+   "snip": "The Swiss psychologist Jean Piaget has shown that when young children play with friends and sing rhymes together, they learn languages better",
+   "cat": "Society",
+   "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+   "h": "The new math behind RBI panel’s 2029 post-quantum deadline",
+   "link": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-28T20:33:12+05:30",
+   "date": "2026-12-28",
+   "snip": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against the threat posed by quantum computers; the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 5
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+   "h": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+   "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-28T20:32:03+05:30",
+   "date": "2026-12-28",
+   "snip": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "h": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+   "link": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-28T20:30:16+05:30",
+   "date": "2026-12-28",
+   "snip": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space capabilities, strategic autonomy",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 3
   },
   {
    "id": "https://www.thehindu.com/business/loan-app-fraud-surges-rbi-cancels-licences-of-eight-nbfcs-fm-informs-parliament/article71865183.ece",
@@ -1070,6 +1238,18 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "h": "In 2026, India’s space economy fell out of step with the space programme",
+   "link": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-27T20:10:52+05:30",
+   "date": "2026-12-27",
+   "snip": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
   },
   {
    "id": "https://www.thehindu.com/sci-tech/energy-and-environment/study-outlines-why-25-village-assam-cluster-treats-endangered-apes-as-neighbours/article71862063.ece",
@@ -4144,6 +4324,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+   "h": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
+   "link": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-24T21:50:35+05:30",
+   "date": "2026-12-24",
+   "snip": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
    "h": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
    "link": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
@@ -4622,198 +4814,6 @@
    "cat": "Environment",
    "gs": "GS3",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
-   "h": "FM introduces banking reforms bill to hike FDI in PSU banks in Lok Sabha; referred to Standing Committee",
-   "link": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-24T13:29:02+05:30",
-   "date": "2026-12-24",
-   "snip": "Strongly opposing the Bill at the introduction stage, Opposition members said the bill would adversely impact the public sector banks",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/india/isro-gaganyaan-first-uncrewed-g1-mission-delayed-2027-jitendra-singh-11019342/",
-   "h": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027",
-   "link": "https://indianexpress.com/article/india/isro-gaganyaan-first-uncrewed-g1-mission-delayed-2027-jitendra-singh-11019342/",
-   "src": "Indian Express - India",
-   "t": "2026-12-24T13:15:19+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354349",
-   "h": "बीएनएस में न्याय-केंद्रित दृष्टिकोण",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354349",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518529+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354353",
-   "h": "नीति आयोग ने भारत में अनुसंधान के व्यावहारिक उपयोग और नवाचार व्यवस्था को मजबूत करने के लिए संस्थागत अनुसंधान रूपांतरण स्कोर (आईआरटीएस) रिपोर्ट जारी की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354353",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518510+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354348",
-   "h": "राष्ट्रीय मादक पदार्थ नियंत्रण दृष्टि दस्तावेज",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354348",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518490+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354345",
-   "h": "महिलाओं के खिलाफ साइबर अपराध और ऑनलाइन उत्पीड़न की रोकथाम",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354345",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518461+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
-   "h": "डीपीडीपी अधिनियम, 2023 के तहत बच्चों के व्यक्तिगत डेटा को प्रोसेस करने से पहले माता-पिता की सत्यापन योग्य सहमति लेना अनिवार्य",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518221+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
-   "h": "भारत ने राष्ट्रीय सुपरकंप्यूटिंग मिशन के तहत 100 पेटाफ्लॉप्स की कंप्यूटिंग क्षमता वाले 43 स्वदेशी सुपरकंप्यूटर स्थापित किए",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354376",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518200+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
-   "h": "विद्युत क्षेत्र को कोयले की आपूर्ति 512 रेक प्रतिदिन तक पहुँचने से ताप विद्युत संयंत्रों में कोयले का भंडार बढ़कर 25.87 मिलियन टन हुआ",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354381",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518176+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354379",
-   "h": "प्रधानमंत्री ने सामाजिक कल्याण के लिए सत्य, सरलता और धर्मपरायणता की प्रेरणा देने वाला एक संस्कृत सुभाषितम् साझा किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354379",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.518147+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354409",
-   "h": "श्री तोखन साहू ने पांच केंद्रशासित प्रदेशों में प्रमुख शहरी मिशनों की प्रगति की समीक्षा की; योजनाओं का शत-प्रतिशत लाभ सुनिश्चित करने तथा परियोजनाओं को समय पर पूरा करने का आह्वान किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354409",
-   "src": "PIB",
-   "t": "2026-12-24T12:33:15.517118+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece",
-   "h": "'Yogi-Modi jodi, vikas ki kamar todi': Congress slams UP government on unspent budget",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-modi-jodi-vikas-ki-kamar-todi-congress-slams-up-government-on-unspent-budget/article71851823.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-24T12:27:18+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-   "h": "Winter Session of Parliament Day 4 LIVE updates: Banking Reforms Bill referred to Standing Committee; Lok Sabha debates GST Bills",
-   "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-24T12:27:10+05:30",
-   "date": "2026-12-24",
-   "snip": "Opposition protests in Lok Sabha over Rahul Gandhi being stopped in Bengal",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/cities/bangalore/rajya-sabha-mp-mansoor-ali-khan-flags-rising-pendency-before-national-commission-for-minorities/article71849239.ece",
-   "h": "Rajya Sabha MP Mansoor Ali Khan flags rising pendency before National Commission for Minorities",
-   "link": "https://www.thehindu.com/news/cities/bangalore/rajya-sabha-mp-mansoor-ali-khan-flags-rising-pendency-before-national-commission-for-minorities/article71849239.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-24T12:03:54+05:30",
-   "date": "2026-12-24",
-   "snip": "Union Minister for Minority Affairs Kiren Rijiju stated that of the 565 complaints received nationally, 187 remained pending as of November 30, 2026. The number of pending complaints had increased from 137 to 187 in just over three months.",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-global/andy-burnham-hope-for-britain-10-point-programme-explained-11019206/",
-   "h": "‘Hope for Britain’: What Andy Burnham wants to change with his 10-point plan",
-   "link": "https://indianexpress.com/article/explained/explained-global/andy-burnham-hope-for-britain-10-point-programme-explained-11019206/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-24T12:01:34+05:30",
-   "date": "2026-12-24",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-bmc-to-process-185-lakh-tonnes-of-waste-at-deonar/article71849650.ece",
-   "h": "Bombay High Court permits BMC to process 185 lakh tonnes of waste at Deonar",
-   "link": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-bmc-to-process-185-lakh-tonnes-of-waste-at-deonar/article71849650.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-24T11:09:25+05:30",
-   "date": "2026-12-24",
-   "snip": "The Bench noted in the order that the work would reduce hazards from fire, reclaim land, and improve environmental conditions in and around the area of the work to provide a healthy environment for residents of Mumbai",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
   }
  ]
 }
