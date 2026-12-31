@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:42:11.863180+05:30",
+ "updated": "2027-01-01T04:10:58.405678+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,102 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/national/telangana/oocyte-racket-lookout-circular-issued-against-kalvakuntla-shailima/article71877607.ece",
+   "h": "Oocyte racket: lookout circular issued against Kalvakuntla Shailima",
+   "link": "https://www.thehindu.com/news/national/telangana/oocyte-racket-lookout-circular-issued-against-kalvakuntla-shailima/article71877607.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-01T04:04:20+05:30",
+   "date": "2027-01-01",
+   "snip": "Ms. Shailima had approached the Telangana High Court seeking protection from coercive action and challenging multiple FIRs registered in connection with the alleged racket",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
+   "h": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
+   "link": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-01T01:11:11+05:30",
+   "date": "2027-01-01",
+   "snip": "Women and Child Development department Secretary Mrinalini Darswal stressed the need to adopt a zero-tolerance approach towards child marriage",
+   "cat": "Society",
+   "gs": "GS1",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece",
+   "h": "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
+   "link": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-01T00:58:33+05:30",
+   "date": "2027-01-01",
+   "snip": "With five labourers from Jammu and Kashmir feared buried in snow after an avalanche struck the forest at Khajua panchayat in Chamba district, efforts are underway to trace them",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/sci-tech/energy-and-environment/wild-again-2027-sunday-magazine-wildlife-special/article71872481.ece",
+   "h": "Wild again 2027 | Special issue",
+   "link": "https://www.thehindu.com/sci-tech/energy-and-environment/wild-again-2027-sunday-magazine-wildlife-special/article71872481.ece",
+   "src": "The Hindu - Environment",
+   "t": "2027-01-01T00:34:02+05:30",
+   "date": "2027-01-01",
+   "snip": "Explore The Hindu Sunday Magazine’s wildlife special",
+   "cat": "Environment",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
+   "h": "A test of transparency: on the Delimitation Commission",
+   "link": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2027-01-01T00:17:11+05:30",
+   "date": "2027-01-01",
+   "snip": "Delimitation Commission must adopt a participative approach",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 5
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece",
+   "h": "Inadequate signals: on industrial production data for November 2026",
+   "link": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2027-01-01T00:12:25+05:30",
+   "date": "2027-01-01",
+   "snip": "Recent IIP data neither capture the past nor predict the future well",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
+   "h": "Bima Sugam launches motor insurance renewal facility for existing car, two-wheeler owners",
+   "link": "https://www.thehindu.com/business/bima-sugam-launches-motor-insurance-renewal-facility-for-existing-car-two-wheeler-owners/article71877700.ece",
+   "src": "The Hindu - Business",
+   "t": "2026-12-31T22:53:33+05:30",
+   "date": "2026-12-31",
+   "snip": "The initiative, regulated by the IRDAI, is aimed at providing vehicle owners with greater transparency, choice and competitive pricing while renewing their motor insurance policies",
+   "cat": "Science & Tech",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
+   "h": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
+   "link": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
+   "src": "The Hindu - National",
+   "t": "2026-12-31T22:49:23+05:30",
+   "date": "2026-12-31",
+   "snip": "The State government hopes to enable zilla panchayats to do so by creating 175 days of employment opportunities in drought-affected taluks",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750",
    "h": "सरकार ने एआई से जुड़े बदलावों को देखते हुए एआई शासन, रोज़गार सुरक्षा और श्रम बल की तैयारी को मज़बूत किया",
@@ -3580,6 +3676,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "h": "In 2026, India’s space economy fell out of step with the space programme",
+   "link": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+   "src": "The Hindu - Science",
+   "t": "2026-12-29T08:44:49+05:30",
+   "date": "2026-12-29",
+   "snip": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 4
+  },
+  {
    "id": "https://indianexpress.com/article/explained/explained-global/new-deals-realignments-foreign-policy-highlights-2026-11024883/",
    "h": "New deals, realignments and friction: 8 foreign policy highlights from 2026, and what to watch for in 2027",
    "link": "https://indianexpress.com/article/explained/explained-global/new-deals-realignments-foreign-policy-highlights-2026-11024883/",
@@ -4612,6 +4720,18 @@
    "score": 3
   },
   {
+   "id": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece",
+   "h": "Hazardous dive: On safety regulations in mines in India",
+   "link": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2026-12-28T12:25:46+05:30",
+   "date": "2026-12-28",
+   "snip": "India must strictly enforce safety regulations in mines",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
    "id": "https://www.thehindu.com/news/national/uttar-pradesh/up-police-bust-inter-state-illegal-sand-mining-network-near-bihar-border-seize-22-trucks/article71864121.ece",
    "h": "U.P. Police bust inter-State illegal sand mining network near Bihar border, seize 22 trucks",
    "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-police-bust-inter-state-illegal-sand-mining-network-near-bihar-border-seize-22-trucks/article71864121.ece",
@@ -4694,126 +4814,6 @@
    "cat": "International Relations",
    "gs": "GS2",
    "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-economics/india-economy-outlook-growth-prospects-and-key-challenges-11023280/",
-   "h": "India’s growth holds up in 2026, but key challenges lie ahead",
-   "link": "https://indianexpress.com/article/explained/explained-economics/india-economy-outlook-growth-prospects-and-key-challenges-11023280/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-28T07:15:50+05:30",
-   "date": "2026-12-28",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-global/china-corruption-xi-jinping-persistence-reason-criticism-11022992/",
-   "h": "China has spent 14 years fighting corruption under Xi Jinping. Why does the problem persist?",
-   "link": "https://indianexpress.com/article/explained/explained-global/china-corruption-xi-jinping-persistence-reason-criticism-11022992/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-28T07:00:52+05:30",
-   "date": "2026-12-28",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
-   "h": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-   "link": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-28T06:58:32+05:30",
-   "date": "2026-12-28",
-   "snip": "The U.S. President called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on U.S. technology",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 4
-  },
-  {
-   "id": "https://indianexpress.com/article/opinion/editorials/india-industrial-workplace-safety-mining-accidents-worker-deaths-11023171/",
-   "h": "On factory floors, in mines, enforce safety",
-   "link": "https://indianexpress.com/article/opinion/editorials/india-industrial-workplace-safety-mining-accidents-worker-deaths-11023171/",
-   "src": "Indian Express - Editorials",
-   "t": "2026-12-28T06:10:09+05:30",
-   "date": "2026-12-28",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://indianexpress.com/article/opinion/editorials/india-online-safety-regulations-cybercrime-digital-fraud-11023214/",
-   "h": "Open up conversation on online safety, freedom",
-   "link": "https://indianexpress.com/article/opinion/editorials/india-online-safety-regulations-cybercrime-digital-fraud-11023214/",
-   "src": "Indian Express - Editorials",
-   "t": "2026-12-28T06:00:16+05:30",
-   "date": "2026-12-28",
-   "snip": "",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
-   "h": "At least 18 killed in Saudi strike in Yemen, Houthi-run TV reports",
-   "link": "https://www.thehindu.com/news/international/several-killed-in-saudi-strike-in-yemen-december-27-2026/article71863132.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-28T03:20:57+05:30",
-   "date": "2026-12-28",
-   "snip": "⁠Saudi-led coalition fighting the ‌Iran-aligned Houthis in Yemen has previously said it takes all necessary measures ‌to avoid civilian ​casualties",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
-   "h": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-28T02:39:29+05:30",
-   "date": "2026-12-28",
-   "snip": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
-   "h": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
-   "link": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
-   "src": "The Hindu - International",
-   "t": "2026-12-28T00:52:47+05:30",
-   "date": "2026-12-28",
-   "snip": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
-   "h": "Axis Bank says it detected cybersecurity incident but no impact on operations",
-   "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-28T00:48:23+05:30",
-   "date": "2026-12-28",
-   "snip": "The incident had no ​impact ‌on the bank’s operations ‌or business ​continuity",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece",
-   "h": "False flag: On the restrictions on OCI cardholders",
-   "link": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece",
-   "src": "The Hindu - Editorial",
-   "t": "2026-12-28T00:29:40+05:30",
-   "date": "2026-12-28",
-   "snip": "Restrictions on OCI cardholders are meant to stifle criticism of the government",
-   "cat": "International Relations",
-   "gs": "GS2",
-   "score": 4
   }
  ]
 }
