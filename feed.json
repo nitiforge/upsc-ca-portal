@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:33:34.536521+05:30",
+ "updated": "2027-01-02T06:13:35.427743+05:30",
  "status": {
   "PIB": "ok (20)",
   "The Hindu - National": "ok (60)",
@@ -15,6 +15,78 @@
   "Rajya Sabha TV / Sansad TV": "failed: URLError"
  },
  "items": [
+  {
+   "id": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+   "h": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's armed forces 'firing at targets'",
+   "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+   "src": "The Hindu - International",
+   "t": "2027-01-02T06:06:21+05:30",
+   "date": "2027-01-02",
+   "snip": "Iranian state media reports explosions in Tehran and other cities",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/victim-of-malicious-paid-news-campaign-indian-origin-businessman-associated-with-us-iran-talks/article71881517.ece",
+   "h": "Victim of ‘malicious paid news campaign’: Indian-origin businessman associated with U.S.-Iran talks",
+   "link": "https://www.thehindu.com/news/international/victim-of-malicious-paid-news-campaign-indian-origin-businessman-associated-with-us-iran-talks/article71881517.ece",
+   "src": "The Hindu - International",
+   "t": "2027-01-02T04:07:04+05:30",
+   "date": "2027-01-02",
+   "snip": "Mr. Srivastava came under the spotlight after a section of the media reported how the U.S.-based businessman became an intermediary in the U.S.-Iran talks, claiming ties with senior government functionaries in Tehran",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+   "h": "Karnataka gets new Chief Justice",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-02T03:32:19+05:30",
+   "date": "2027-01-02",
+   "snip": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+   "h": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+   "link": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-02T02:18:17+05:30",
+   "date": "2027-01-02",
+   "snip": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+   "h": "Telangana High Court sets norms for AI usage in administration",
+   "link": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-02T00:52:55+05:30",
+   "date": "2027-01-02",
+   "snip": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities in the use of AI",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece",
+   "h": "Deadly slide: On the avalanches in Kashmir",
+   "link": "https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece",
+   "src": "The Hindu - Editorial",
+   "t": "2027-01-02T00:35:26+05:30",
+   "date": "2027-01-02",
+   "snip": "Early warning systems are indispensable in high-altitude zones",
+   "cat": "Polity",
+   "gs": "GS2",
+   "score": 3
+  },
   {
    "id": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211",
    "h": "गुणवत्ता और वित्तीय व्यवहार्यता सुनिश्चित करने के लिए एनएचएआई ने बार–बिलाड़ा–जोधपुर राजमार्ग रखरखाव अनुबंध की असामान्य रूप से कम बोली खारिज की",
@@ -256,6 +328,18 @@
    "score": 2
   },
   {
+   "id": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+   "h": "Cuba says drones built at bombed military site were strictly for defense",
+   "link": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+   "src": "The Hindu - International",
+   "t": "2027-01-02T00:28:23+05:30",
+   "date": "2027-01-02",
+   "snip": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
+  },
+  {
    "id": "https://www.thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
    "h": "Malkajgiri Police step up drive against child labour, trafficking",
    "link": "https://www.thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
@@ -278,6 +362,30 @@
    "cat": "Polity",
    "gs": "GS2",
    "score": 3
+  },
+  {
+   "id": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
+   "h": "U.S.-Iran Islamabad MoU not a ‘dead’ pact: Pakistan",
+   "link": "https://www.thehindu.com/news/international/us-iran-islamabad-mou-not-a-dead-pact-pakistan/article71881460.ece",
+   "src": "The Hindu - International",
+   "t": "2027-01-01T23:53:01+05:30",
+   "date": "2027-01-01",
+   "snip": "The spokesperson said the MoU, which was signed in June 2026, marked the first time the two countries had signed an understanding on 14 important provisions, in line with their respective foreign policy priorities",
+   "cat": "Economy",
+   "gs": "GS3",
+   "score": 2
+  },
+  {
+   "id": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+   "h": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+   "link": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+   "src": "The Hindu - National",
+   "t": "2027-01-01T23:13:47+05:30",
+   "date": "2027-01-01",
+   "snip": "According to an order, the government has given the nod for creation of 44 posts, comprising 28 regular and 16 contract posts, by surrendering 74 non-essential posts of equivalent financial value",
+   "cat": "International Relations",
+   "gs": "GS2",
+   "score": 2
   },
   {
    "id": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
@@ -4706,114 +4814,6 @@
    "cat": "Geography",
    "gs": "GS1",
    "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece",
-   "h": "Medical education expanding, MBBS seats rise from 51,000 to 1.41 lakh in 12 years: Nadda",
-   "link": "https://www.thehindu.com/news/national/medical-education-expanding-mbbs-seats-rise-from-51000-to-141-lakh-in-12-years-nadda/article71868301.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:55:06+05:30",
-   "date": "2026-12-29",
-   "snip": "The Union Health Minister told the Rajya Sabha that only about 200 of 1.41 lakh seats were vacant, as Minister of State Anupriya Patel said full immunisation coverage had risen to 98%",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/bjp-rss-philosophy-has-ruined-adivasis-kharge/article71868196.ece",
-   "h": "BJP, RSS philosophy has ruined Adivasis: Kharge",
-   "link": "https://www.thehindu.com/news/national/bjp-rss-philosophy-has-ruined-adivasis-kharge/article71868196.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:46:28+05:30",
-   "date": "2026-12-29",
-   "snip": "Initiating a short-duration discussion in the Rajya Sabha on tribals, the Leader of the Opposition said water, forests and land face the greatest threat in BJP-ruled States with large tribal populations",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 3
-  },
-  {
-   "id": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
-   "h": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
-   "link": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
-   "src": "The Hindu - Business",
-   "t": "2026-12-29T15:45:38+05:30",
-   "date": "2026-12-29",
-   "snip": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap.",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/food/features/tamil-farmers-toor-dal-red-mud-mann-kattiya-thuvaram-paruppu-traditional-food/article71863948.ece",
-   "h": "Why Tamil Nadu’s farmers are rolling their toor dal in red mud again",
-   "link": "https://www.thehindu.com/food/features/tamil-farmers-toor-dal-red-mud-mann-kattiya-thuvaram-paruppu-traditional-food/article71863948.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:31:33+05:30",
-   "date": "2026-12-29",
-   "snip": "A practice that was discontinued across districts such as Krishnagiri and Erode when chemicals entered agriculture is back, amplifying taste, nutrition and shelf-life",
-   "cat": "Economy",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/msmes-lifeline-of-indian-economy-karnataka-governor-sudha-yadav/article71866268.ece",
-   "h": "MSMEs lifeline of Indian economy: Karnataka Governor Sudha Yadav",
-   "link": "https://www.thehindu.com/news/national/karnataka/msmes-lifeline-of-indian-economy-karnataka-governor-sudha-yadav/article71866268.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:24:04+05:30",
-   "date": "2026-12-29",
-   "snip": "Modern technology and ethical values are essential for global competitiveness, she urges entrepreneurs",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/maharashtra/dipke-asks-villagers-in-maharashtras-dharashiv-to-protest-over-water-education-rural-infrastructure/article71868225.ece",
-   "h": "Dipke asks villagers in Maharashtra’s Dharashiv to protest over water, education, rural infrastructure",
-   "link": "https://www.thehindu.com/news/national/maharashtra/dipke-asks-villagers-in-maharashtras-dharashiv-to-protest-over-water-education-rural-infrastructure/article71868225.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:23:41+05:30",
-   "date": "2026-12-29",
-   "snip": "Discussions focused on drought, water scarcity, farmer suicides, crop insurance, education and basic rural infrastructure",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/karnataka/belagavi-district-receives-third-prize-for-excellence-in-implementing-jal-jeevan-mission/article71865299.ece",
-   "h": "Belagavi district receives third prize for excellence in Implementing ‘Jal Jeevan Mission’",
-   "link": "https://www.thehindu.com/news/national/karnataka/belagavi-district-receives-third-prize-for-excellence-in-implementing-jal-jeevan-mission/article71865299.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:13:20+05:30",
-   "date": "2026-12-29",
-   "snip": "ZP CEO Rahul Shinde Receives Award from Union Minister",
-   "cat": "Science & Tech",
-   "gs": "GS3",
-   "score": 2
-  },
-  {
-   "id": "https://www.thehindu.com/news/national/how-will-whistleblowers-be-protected-hooda-asks-in-debate-on-anti-doping-bill/article71868182.ece",
-   "h": "‘How will whistleblowers be protected?’ Hooda asks in debate on anti-doping bill",
-   "link": "https://www.thehindu.com/news/national/how-will-whistleblowers-be-protected-hooda-asks-in-debate-on-anti-doping-bill/article71868182.ece",
-   "src": "The Hindu - National",
-   "t": "2026-12-29T15:03:11+05:30",
-   "date": "2026-12-29",
-   "snip": "Participating in the debate on the Bill, which was passed by the Rajya Sabha last week, Deepender Hooda said while his party backs the push to protect athletes from suppliers of banned substances, some issues need more clarity",
-   "cat": "Polity",
-   "gs": "GS2",
-   "score": 2
-  },
-  {
-   "id": "https://indianexpress.com/article/explained/explained-politics/adivasi-vs-vanvasi-rahul-gandhi-rss-bjp-tribals-parliament-11025390/",
-   "h": "Adivasi vs Vanvasi: Why Rahul Gandhi has questioned the RSS-BJP’s term for tribals",
-   "link": "https://indianexpress.com/article/explained/explained-politics/adivasi-vs-vanvasi-rahul-gandhi-rss-bjp-tribals-parliament-11025390/",
-   "src": "Indian Express - Explained",
-   "t": "2026-12-29T14:54:19+05:30",
-   "date": "2026-12-29",
-   "snip": "",
-   "cat": "Society",
-   "gs": "GS1",
-   "score": 4
   }
  ]
 }
